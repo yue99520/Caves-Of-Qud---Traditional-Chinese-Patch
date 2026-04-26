@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<options>
+  <option ID="OptionMasterVolume" DisplayText="主音量" Category="Sound" Type="Slider" Min="0" Max="100" Increment="5" Default="100"></option>
+  <option ID="OptionSound" DisplayText="音效" Category="Sound" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionSoundVolume" Requires="OptionSound==Yes" DisplayText="音效音量" Category="Sound" Type="Slider" Min="0" Max="100" Increment="5" Default="100"></option>
+  <option ID="OptionMusic" DisplayText="音樂" Category="Sound" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionMusicVolume" Requires="OptionMusic==Yes" DisplayText="音樂音量" Category="Sound" Type="Slider" Min="0" Max="100" Increment="5" Default="100"></option>
+  <option ID="OptionAmbient" DisplayText="環境音" Category="Sound" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionAmbientVolume" Requires="OptionAmbient==Yes" DisplayText="環境音音量" Category="Sound" Type="Slider" Min="0" Max="100" Increment="5" Default="50"></option>
+  <option ID="OptionUseInterfaceSounds" Requires="OptionSound==Yes,OptionShowAdvancedOptions==Yes" DisplayText="介面音效" Category="Sound" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionInterfaceVolume" Requires="OptionUseInterfaceSounds==Yes,OptionShowAdvancedOptions==Yes" DisplayText="介面音量" Category="Sound" Type="Slider" Min="0" Max="100" Increment="5" Default="100"></option>
+  <option ID="OptionUseCombatSounds" Requires="OptionSound==Yes,OptionShowAdvancedOptions==Yes" DisplayText="戰鬥音效" Category="Sound" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionCombatVolume" Requires="OptionUseCombatSounds==Yes,OptionShowAdvancedOptions==Yes" DisplayText="戰鬥音量" Category="Sound" Type="Slider" Min="0" Max="100" Increment="5" Default="100"></option>
+  <option ID="OptionPlayFireSounds" Requires="OptionSound==Yes,OptionShowAdvancedOptions==Yes" DisplayText="火焰嗶剝聲" Category="Sound" Type="Checkbox" Default="Yes"></option>
+
+
+  <option ID="OptionDisplayBrightness" DisplayText="亮度" Category="Display" Type="Slider" Min="-100" Max="100" Increment="5" Default="0"></option>
+  <option ID="OptionDisplayContrast" DisplayText="對比" Category="Display" Type="Slider" Min="-100" Max="100" Increment="5" Default="0"></option>
+  <option ID="OptionDisplayFullscreen" DisplayText="全螢幕" Category="Display" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionDisplayResolution" DisplayText="全螢幕解析度" Category="Display" Type="BigCombo" Values="*Resolution" Default="Unset"></option>
+  <option ID="OptionDisplayFramerate" DisplayText="畫面更新率" Category="Display" Type="Combo" Values="10,20,30,40,50,60,120,Unlimited,VSync" Default="VSync"></option>
+  <option ID="OptionUseTiles" Requires="OptionShowAdvancedOptions==Yes" DisplayText="啟用圖塊圖形" Category="Display" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionDisplayVignette" DisplayText="顯示暈影效果" Category="Display" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionDisplayScanlines" DisplayText="顯示掃描線" Category="Display" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionUseOverlayCombatEffects" Requires="OptionShowAdvancedOptions==Yes" DisplayText="顯示戰鬥動畫" Category="Display" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionUseOverlayDamageText" Requires="OptionShowAdvancedOptions==Yes" DisplayText="顯示浮動傷害數字" Category="Display" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionUseParticleVFX" Requires="OptionShowAdvancedOptions==Yes" DisplayText="顯示現代視覺特效" Category="Display" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionUseTextParticleVFX" Requires="OptionShowAdvancedOptions==Yes" DisplayText="顯示 ASCII 視覺特效" Category="Display" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionDisableFloorTextures" Requires="OptionShowAdvancedOptions==Yes" DisplayText="停用地板紋理" Category="Display" Type="Checkbox" Default="No"></option>
+  <option ID="OptionDisableBloodsplatter" Requires="OptionShowAdvancedOptions==Yes" DisplayText="停用血液飛濺" Category="Display" Type="Checkbox" Default="No"></option>
+  <option ID="OptionDisableSmoke" Requires="OptionShowAdvancedOptions==Yes" DisplayText="停用煙霧效果" Category="Display" Type="Checkbox" Default="No"></option>
+  <option ID="OptionDisableImposters" Requires="OptionShowAdvancedOptions==Yes" DisplayText="停用現代圖塊式視覺特效" Category="Display" Type="Checkbox" Default="No"></option>
+  <option ID="OptionMainMenuBackground" Requires="OptionShowAdvancedOptions==Yes" DisplayText="主選單背景圖" Category="Display" Type="Combo" Values="Modern,Classic" Default="Modern"></option>
+
+
+  <option ID="OptionsKeybindings" DisplayText="按鍵設定" Category="Controls" Type="Button" OnClick="Qud.UI.KeybindsScreen.ShowKeybindsClick" SearchKeywords="按鍵 Control bindings"></option>
+  <option ID="OptionKeyRepeatDelay" DisplayText="按鍵重複延遲" Category="Controls" Type="Slider" Min="5" Max="100" Increment="5" Default="10"></option>
+  <option ID="OptionKeyRepeatRate" DisplayText="按鍵重複速度" Category="Controls" Type="Slider" Min="0" Max="100" Increment="5" Default="90"></option>
+  <option ID="OptionMouseInput" Requires="OptionShowAdvancedOptions==Yes" DisplayText="允許滑鼠輸入" Category="Controls" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionMouseMovement" Requires="OptionMouseInput==Yes,OptionShowAdvancedOptions==Yes" DisplayText="允許滑鼠移動" Category="Controls" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionMouseScrollWheel" Requires="OptionMouseInput==Yes,OptionShowAdvancedOptions==Yes" DisplayText="允許滾輪縮放" Category="Controls" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionCapInputBuffer" Requires="OptionShowAdvancedOptions==Yes" DisplayText="輸入緩衝限制為兩個指令" Category="Controls" Type="Checkbox" Default="Yes"></option>
+
+
+  <option ID="OptionDisableFullscreenColorEffects" DisplayText="停用全螢幕色彩效果（色覺輔助）" Category="Accessibility" Type="Checkbox" Default="No"></option>
+  <option ID="OptionAlphanumericBits" DisplayText="位元以字母數字而非圓點顯示（色覺輔助）" Category="Accessibility" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionDisableTextAnimationEffects" DisplayText="停用大部分圖塊式閃爍效果" Category="Accessibility" Type="Checkbox" Default="No"></option>
+  <option ID="OptionDisableTextWarpEffects" DisplayText="停用圖塊式畫面扭曲效果" Category="Accessibility" Type="Checkbox" Default="No"></option>
+  <option ID="OptionDisableFullscreenWarpEffects" DisplayText="停用全螢幕扭曲效果" Category="Accessibility" Type="Checkbox" Default="No"></option>
+
+
+  <option ID="OptionModernUI" Requires="OptionShowAdvancedOptions==Yes" DisplayText="啟用現代介面" Category="UI" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionPrereleaseStageScale" Requires="OptionModernUI==Yes" DisplayText="介面縮放" Category="UI" Type="Combo" Values="auto,auto x1.25,auto x1.5,.5,.75,1.0,1.25,1.5,2" Default="auto"></option>
+  <option ID="OptionModernCharacterSheet" Requires="OptionModernUI==Yes,OptionShowAdvancedOptions==Yes" DisplayText="啟用現代介面角色面板" Category="UI" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionCharacterSheetAdditionalScale" Requires="OptionModernUI==Yes,OptionModernCharacterSheet==Yes,OptionShowAdvancedOptions==Yes" DisplayText="角色面板額外縮放百分比" Category="UI" Type="Slider" Min="-50" Max="50" Increment="1" Default="0"></option>
+  <option ID="OptionPlayScale" Requires="OptionModernUI==Yes" DisplayText="遊戲區域縮放" Category="UI" Type="Combo" Values="Fit,Cover,Pixel Perfect" Default="Cover" SearchKeywords="Fit Cover Pixel Perfect 適合 覆蓋 像素完美">
+    <helptext>
+        控制遊戲區域在介面以外空間的縮放方式。
+
+        {{W|Fit}}：將完整遊戲區域顯示於螢幕內。可能造成黑邊。
+        {{W|Cover}}：確保遊戲區域填滿螢幕。將黑邊降至最低。
+        {{W|Pixel Perfect}}：將遊戲區域縮放為像素圖整數倍。畫面最銳利。
+    </helptext>
+  </option>
+  <option ID="OptionTileScale" Requires="OptionModernUI==Yes,OptionPlayScale==Pixel Perfect" DisplayText="像素完美時的圖塊縮放倍數" Category="UI" Type="Combo" Values="1,2,3,4,5,6,7,8" Default="1"></option>
+  <option ID="OptionAbilityBarMode" DisplayText="能力列模式" Category="UI" Type="Combo" Values="Full,Compact" Default="Full"></option>
+  <option ID="OptionOverlayMinimap" Requires="OptionModernUI==Yes" DisplayText="顯示小地圖" Category="UI" Type="Checkbox" Default="No"></option>
+  <option ID="OptionOverlayNearbyObjects" Requires="OptionModernUI==Yes" DisplayText="顯示附近物件清單" Category="UI" Type="Checkbox" Default="No"></option>
+  <option ID="OptionOverlayNearbyObjectsLocal" Requires="OptionModernUI==Yes,OptionOverlayNearbyObjects==Yes,OptionShowAdvancedOptions==Yes" DisplayText="附近物件清單：僅顯示目前格內容" Category="UI" Type="Checkbox" Default="No"></option>
+  <option ID="OptionOverlayNearbyObjectsPools" Requires="OptionModernUI==Yes,OptionOverlayNearbyObjects==Yes,OptionShowAdvancedOptions==Yes" DisplayText="附近物件清單：顯示液體水窪" Category="UI" Type="Checkbox" Default="No"></option>
+  <option ID="OptionOverlayNearbyObjectsPlants" Requires="OptionModernUI==Yes,OptionOverlayNearbyObjects==Yes,OptionShowAdvancedOptions==Yes" DisplayText="附近物件清單：顯示植物" Category="UI" Type="Checkbox" Default="No"></option>
+  <option ID="OptionOverlayNearbyObjectsTakeable" Requires="OptionModernUI==Yes,OptionOverlayNearbyObjects==Yes,OptionShowAdvancedOptions==Yes" DisplayText="附近物件清單：僅顯示可拾取物件" Category="UI" Type="Checkbox" Default="No"></option>
+  <option ID="OptionMessageLineLogScale" Requires="OptionModernUI==Yes" DisplayText="訊息日誌字級（pt）" Category="UI" Type="Slider" Min="-12" Max="24" Increment="1" Default="0"></option>
+  <option ID="OptionDockMovable" Requires="OptionModernUI==Yes,OptionShowAdvancedOptions==Yes" DisplayText="停靠訊息日誌與小地圖" Category="UI" Type="Combo" Values="Unset,Right,Left,Flip" Default="Right"></option>
+  <option ID="OptionDockOpacity" Requires="OptionModernUI==Yes,OptionDockMovable!=Unset" DisplayText="停靠面板背景不透明度" Category="UI" Type="Slider" Min="0" Max="100" Increment="10" Default="100"></option>
+  <option ID="OptionMouseCursor" Requires="OptionModernUI==Yes" DisplayText="滑鼠游標外觀" Category="UI" Type="Combo" Values="System,Default,Alternate" Default="Default" />
+  <option ID="OptionMouseAutoHideCursorEnabled" Requires="OptionModernUI==Yes,OptionShowAdvancedOptions==Yes" DisplayText="閒置時自動隱藏游標" Category="UI" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionControllerFont" Requires="OptionModernUI==Yes" DisplayText="搖桿按鈕外觀" Category="UI" Type="Combo" Values="Auto,KBM,XBox,PS,XBox Filled,PS Filled" Default="Auto" />
+  <option ID="OptionFloatingKeyboard" Requires="OptionShowAdvancedOptions==Yes" DisplayText="於支援裝置顯示浮動鍵盤輸入" Category="UI" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionZoomSensitivity" Requires="OptionModernUI==Yes,OptionShowAdvancedOptions==Yes" DisplayText="縮放靈敏度" Category="UI" Type="Slider" Min="1" Max="25" Increment="1" Default="1"></option>
+  <option ID="OptionTooltipDelay" DisplayText="工具提示延遲（ms）" Category="UI" Type="Slider" Min="0" Max="3000" Increment="100" Default="1000"></option>
+  <option ID="Option@HPColor" DisplayText="依生命狀態變色你的角色字符" Category="UI" Type="Checkbox"  Default="Yes"></option>
+  <option ID="Option@AlwaysHPColor" Requires="OptionShowAdvancedOptions==Yes" DisplayText="忽略所有生命狀態以外會改變角色字符顏色的效果" Category="UI" Type="Checkbox"  Default="No"></option>
+  <option ID="Option@MutationColor" Requires="OptionShowAdvancedOptions==Yes" DisplayText="允許突變改變你的角色字符顏色" Category="UI" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionDisplayMousableZoneTransitionBorder" Requires="OptionModernUI==Yes,OptionShowAdvancedOptions==Yes" DisplayText="顯示可點擊的區域過渡箭頭" Category="UI" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionShiftHidesSidebar" Requires="OptionShowAdvancedOptions==Yes" DisplayText="按 Shift 隱藏側邊欄" Category="UI" Type="Checkbox" Default="No"></option>
+  <option ID="OptionAllowFramelessZoomOut" Requires="OptionShowAdvancedOptions==Yes" DisplayText="最大縮小時隱藏遊戲畫面邊框" Category="UI" Type="Checkbox" Default="No"></option>
+  <option ID="OptionHighlightStairs" Requires="OptionShowAdvancedOptions==Yes" DisplayText="始終強調樓梯" Category="UI" Type="Checkbox" Default="No"></option>
+  <option ID="OptionLogTurnSeparator" Requires="OptionShowAdvancedOptions==Yes" DisplayText="戰鬥時於每回合末添加分隔線" Category="UI" Type="Checkbox" Default="No"></option>
+  <option ID="OptionIndentBodyParts" Requires="OptionShowAdvancedOptions==Yes" DisplayText="於裝備畫面以附著關係縮排部位" Category="UI" Type="Checkbox" Default="No"></option>
+  <option ID="OptionShowDetailedWeaponStats" Requires="OptionShowAdvancedOptions==Yes" DisplayText="於武器名稱顯示詳細穿透與傷害" Category="UI" Type="Checkbox" Default="No"></option>
+  <option ID="OptionTakeallCorpses" Requires="OptionShowAdvancedOptions==Yes" DisplayText="使用「全部拾取」時包含屍體" Category="UI" Type="Checkbox" Default="No"></option>
+  <option ID="OptionDropAll" Requires="OptionShowAdvancedOptions==Yes" DisplayText="於物品上啟用「全部丟棄」操作" Category="UI" Type="Checkbox" Default="No"></option>
+  <option ID="OptionNavigateInventoryAndEquipmentWithPagination" Requires="OptionModernUI==Yes,OptionShowAdvancedOptions==Yes" DisplayText="以左/右翻頁鍵切換物品欄與裝備欄而非移動鍵" Category="UI" Type="Checkbox" Default="No"></option>
+  <option ID="OptionPressingRightInInventoryEquips" Requires="OptionShowAdvancedOptions==Yes,OptionNavigateInventoryAndEquipmentWithPagination==Yes" DisplayText="於裝備畫面按右/左裝備或卸下選取物品" Category="UI" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionExpandHighlightedInventoryAndEquipmentPane" Requires="OptionShowAdvancedOptions==Yes" DisplayText="聚焦時展開裝備或物品欄面板" Category="UI" Type="Checkbox" Default="No"></option>
+  <option ID="OptionStatusScreenSize" DisplayText="角色面板大小" Category="UI" Type="Combo" Values="Standard,Full Height,Full" Default="Standard"></option>
+  <option ID="OptionTutorialComplete" Requires="OptionShowAdvancedOptions==Yes" DisplayText="將教學移到遊戲模式清單末端" Category="UI" Type="Checkbox" Default="No"></option>
+  <option ID="OptionShowCollectionBadges" Requires="OptionShowAdvancedOptions==Yes" DisplayText="在主選單顯示收藏家印璽" Category="UI" Type="Checkbox" Default="Yes"></option>
+
+  <option ID="OptionShowSidebarAbilities" Requires="OptionShowAdvancedOptions==Yes,OptionModernUI==No" DisplayText="於側邊欄顯示能力圖示" Category="Legacy UI" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionShowCurrentCellPopup" Requires="OptionShowAdvancedOptions==Yes,OptionModernUI==No" DisplayText="以彈窗顯示目前格內容" Category="Legacy UI" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionShowMonsterHPHearts" Requires="OptionModernUI!=Yes,OptionShowAdvancedOptions==Yes" DisplayText="依目標剩餘生命為命中的心型符號上色" Category="Legacy UI" Type="Checkbox" Default="No"></option>
+  <option ID="OptionShowNumberOfItems" Requires="OptionModernUI!=Yes,OptionShowAdvancedOptions==Yes" DisplayText="於各物品分類顯示數量" Category="Legacy UI" Type="Checkbox" Default="No"></option>
+  <option ID="OptionLocationIntseadOfName" Requires="OptionModernUI!=Yes,OptionShowAdvancedOptions==Yes" DisplayText="側邊欄顯示位置而非名稱" Category="Legacy UI" Type="Checkbox" Default="No"></option>
+  <option ID="OptionMapDirectionsToKeypad" Requires="OptionShowAdvancedOptions==Yes" DisplayText="始終將方向對應到數字鍵盤" Category="Legacy UI" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionMapShiftDirectionToPage" Requires="OptionShowAdvancedOptions==Yes" DisplayText="將 Shift+方向對應到選單翻頁（不適用數字鍵盤綁定）" Category="Legacy UI" Type="Checkbox" Default="No"></option>
+  <option ID="OptionPushAZHotkeys" Requires="OptionShowAdvancedOptions==Yes,OptionModernUI==No" DisplayText="始終將 A-Z 熱鍵傳遞給舊介面" Category="Legacy UI" Type="Checkbox" Default="No"></option>
+
+
+  <option ID="OptionAutoSip" DisplayText="口渴時自動飲用淡水" Category="Automation" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionAutoSipLevel" Requires="OptionAutoSip==Yes" DisplayText="自動飲水的口渴閾值" Category="Automation" Type="Combo" Values="Dehydrated,Parched,Thirsty,Quenched,Tumescent" Default="Thirsty"></option>
+  <option ID="OptionAutoTorch" DisplayText="自動熄滅與點燃火把" Category="Automation" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionAutoDisassembleScrap" DisplayText="自動拆解廢料" Category="Automation" Type="Checkbox" Default="No"></option>
+  <option ID="OptionAutoexploreIgnoreEasyEnemies" DisplayText="忽略敵對生物的難度閾值" Category="Automation" Type="Combo" Values="None,Easy,Average,Tough,Very Tough,Impossible" Default="None"></option>
+  <option ID="OptionAutoexploreIgnoreDistantEnemies" Requires="OptionShowAdvancedOptions==Yes" DisplayText="忽略敵對生物的距離閾值" Category="Automation" Type="Combo" Values="None,1,2,3,5,7,10,15,20,30,40" Default="None"></option>
+  <option ID="OptionAutoexploreAttackIgnoredAdjacentEnemies" Requires="OptionShowAdvancedOptions==Yes" DisplayText="自動探索時攻擊已忽略但相鄰的敵對生物" Category="Automation" Type="Checkbox" Default="No"></option>
+  <option ID="OptionInterruptHeldMovement" Requires="OptionShowAdvancedOptions==Yes" DisplayText="附近有敵對生物時中斷持續移動" Category="Automation" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionInterruptHeldMovementOnZoneTransition" Requires="OptionShowAdvancedOptions==Yes" DisplayText="進入未探索區域時中斷持續移動" Category="Automation" Type="Checkbox" Default="No"></option>
+  <option ID="OptionUseTextAutowalkThreatIndicator" Requires="OptionShowAdvancedOptions==Yes" DisplayText="以文字自動行動中斷指示取代閃爍紅框" Category="Automation" Type="Checkbox" Default="No"></option>
+  <option ID="OptionAutoexploreChests" DisplayText="自動探索時搜尋容器" Category="Automation" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionDigOnMove" DisplayText="持挖掘工具時，以移動方向自動穿牆" Category="Automation" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionAutosaveInterval" Requires="OptionShowAdvancedOptions==Yes" DisplayText="移動到不同區域時自動存檔" Category="Automation" Type="Combo" Values="0|None,1,2,3,5,7,10,15,20,30,40" Default="5"></option>
+  <option ID="OptionAutoexploreRate" Requires="OptionShowAdvancedOptions==Yes" DisplayText="自動移動最高格/秒與自動攻擊動作/秒" SearchKeywords="自動行動 自動探索 幀率 autoact autoexplore framerate" Category="Automation" Type="Combo" Values="1,2,3,5,7,10,15,20,30,60,0|&#236;" Default="20"></option>
+
+
+  <option ID="OptionAutogetAmmo" Requires="OptionShowAdvancedOptions==Yes" DisplayText="自動拾取彈藥" Category="Autoget" Type="Checkbox"  Default="Yes"></option>
+  <option ID="OptionAutogetPrimitiveAmmo" Requires="OptionShowAdvancedOptions==Yes" DisplayText="自動拾取原始彈藥" Category="Autoget" Type="Checkbox"  Default="No"></option>
+  <option ID="OptionAutogetNuggets" Requires="OptionShowAdvancedOptions==Yes" DisplayText="自動拾取銅、銀、金塊" Category="Autoget" Type="Checkbox"  Default="Yes"></option>
+  <option ID="OptionAutogetTradeGoods" Requires="OptionShowAdvancedOptions==Yes" DisplayText="自動拾取交易物品" Category="Autoget" Type="Checkbox"  Default="Yes"></option>
+  <option ID="OptionAutogetFood" Requires="OptionShowAdvancedOptions==Yes" DisplayText="自動拾取食物" Category="Autoget" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionAutogetFreshWater" Requires="OptionShowAdvancedOptions==Yes" DisplayText="自動拾取淡水" Category="Autoget" Type="Checkbox"  Default="Yes"></option>
+  <option ID="OptionAutogetDroppedLiquid" Requires="OptionShowAdvancedOptions==Yes" DisplayText="自動拾取你丟棄容器中的液體" Category="Autoget" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionAutogetSpecialItems" Requires="OptionShowAdvancedOptions==Yes" DisplayText="自動拾取特殊物品" Category="Autoget" Type="Checkbox"  Default="Yes"></option>
+  <option ID="OptionAutogetArtifacts" Requires="OptionShowAdvancedOptions==Yes" DisplayText="自動拾取遺物" Category="Autoget" Type="Checkbox"  Default="Yes"></option>
+  <option ID="OptionAutogetScrap" Requires="OptionShowAdvancedOptions==Yes" DisplayText="自動拾取廢料" Category="Autoget" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionAutogetBooks" Requires="OptionShowAdvancedOptions==Yes" DisplayText="自動拾取書籍" Category="Autoget" Type="Checkbox" Default="No"></option>
+  <option ID="OptionAutogetZeroWeight" Requires="OptionShowAdvancedOptions==Yes"  DisplayText="自動拾取無重量物品" Category="Autoget" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionAutogetIfHostiles" Requires="OptionShowAdvancedOptions==Yes" DisplayText="附近有敵對生物時仍自動拾取" Category="Autoget" Type="Checkbox" Default="No"></option>
+  <option ID="OptionAutogetFromNearby" Requires="OptionShowAdvancedOptions==Yes" DisplayText="從相鄰格自動拾取" Category="Autoget" Type="Checkbox" Default="No"></option>
+
+
+  <option ID="OptionAskForWorldmap" Requires="OptionShowAdvancedOptions==Yes" DisplayText="進入世界地圖前提示確認" Category="Prompts" Type="Checkbox" Default="No"></option>
+  <option ID="OptionAskAutostair" Requires="OptionShowAdvancedOptions==Yes" DisplayText="自動行走至樓梯前提示確認" Category="Prompts" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionConfirmSwimming" Requires="OptionShowAdvancedOptions==Yes" DisplayText="游泳前提示確認" Category="Prompts" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionConfirmDangerousLiquid" Requires="OptionShowAdvancedOptions==Yes" DisplayText="飲用或踏入危險液體前提示確認" Category="Prompts" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionAskForOneItem" Requires="OptionShowAdvancedOptions==Yes" DisplayText="從地面拾取時即使只有一項也顯示物品清單" Category="Prompts" Type="Checkbox" Default="No"></option>
+  <option ID="OptionDisplayHPWarning" Requires="OptionShowAdvancedOptions==Yes" DisplayText="低血量警告閾值" Category="Prompts" Type="Combo" Values="20%,40%,60%,80%,100%,No Warning" Default="40%"></option>
+  <option ID="OptionDismemberAsPopup" Requires="OptionShowAdvancedOptions==Yes" DisplayText="斷肢或斬首時顯示彈窗" Category="Prompts" Type="Checkbox" Default="No"></option>
+  <option ID="OptionAbilityCooldownWarningAsMessage" Requires="OptionShowAdvancedOptions==Yes" DisplayText="能力冷卻提示以日誌而非彈窗呈現" Category="Prompts" Type="Checkbox" Default="No"></option>
+  <option ID="OptionShowScavengeItemAsMessage" Requires="OptionShowAdvancedOptions==Yes" DisplayText="拾荒物品以日誌而非彈窗呈現" Category="Prompts" Type="Checkbox" Default="No"></option>
+  <option ID="OptionPopupJournalNote" Requires="OptionShowAdvancedOptions==Yes" DisplayText="記錄日誌資訊時顯示彈窗" Category="Prompts" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionDisplayLedLevelUp" Requires="OptionShowAdvancedOptions==Yes" DisplayText="同伴升級時顯示詳細訊息" Category="Prompts" Type="Checkbox" Default="No"></option>
+  <option ID="OptionDefaultDeathToViewFinalMessages" Requires="OptionShowAdvancedOptions==Yes" DisplayText="角色扮演模式死亡時，預設選擇「檢視最終訊息」而非「重新讀取存檔點」" Category="Prompts" Type="Checkbox" Default="Yes"></option>
+
+
+  <option ID="OptionEnableMods" DisplayText="啟用模組" Category="Mods" Type="Checkbox" Default="Yes" Restart="true"></option>
+  <option ID="OptionAllowCSMods" Requires="OptionEnableMods==Yes" DisplayText="允許腳本模組（腳本模組可能含惡意程式碼！）" Category="Mods" Type="Checkbox"  Default="No"></option>
+  <option ID="OptionOutputModAssembly" Requires="OptionEnableMods==Yes,OptionAllowCSMods==Yes,OptionShowAdvancedOptions==Yes" DisplayText="將編譯後的模組組件寫入磁碟" Category="Mods" Type="Checkbox"  Default="Yes"></option>
+  <option ID="OptionHarmonyDebug" Requires="OptionEnableMods==Yes,OptionAllowCSMods==Yes,OptionShowAdvancedOptions==Yes" DisplayText="啟用 Harmony 除錯輸出" Category="Mods" Type="Checkbox"  Default="No"></option>
+
+
+  <option ID="OptionCheckMemory" Requires="OptionShowAdvancedOptions==Yes" DisplayText="記憶體使用量過高時提出警告" Category="Performance" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionCacheEarly" Requires="OptionShowAdvancedOptions==Yes" DisplayText="提早將區域寫入快取（適用低記憶體環境）" Category="Performance" Type="Checkbox" Default="No"></option>
+  <option ID="OptionCollectEarly" Requires="OptionShowAdvancedOptions==Yes" DisplayText="每次區域快取後執行垃圾回收（適用低記憶體環境）" Category="Performance" Type="Checkbox" Default="No"></option>
+  <option ID="OptionDisableFloorTextureObjects" Requires="OptionShowAdvancedOptions==Yes" DisplayText="不產生地板紋理物件" Category="Performance" Type="Checkbox" Default="No"></option>
+  <option ID="OptionThrottleAnimation" Requires="OptionShowAdvancedOptions==Yes" DisplayText="降低動畫頻率（適用低 CPU 環境）" Category="Performance" Type="Checkbox" Default="No"></option>
+
+
+  <option ID="OptionShowAdvancedOptions" DisplayText="顯示進階選項" Category="App Settings" Type="Checkbox" Default="No"></option>
+  <option ID="OptionMusicBackground" Requires="OptionShowAdvancedOptions==Yes" DisplayText="於背景時保持《庫德洞窟》運作" Category="App Settings" Type="Checkbox" Default="No"></option>
+  <option ID="OptionSessionBackups" Requires="OptionShowAdvancedOptions==Yes" DisplayText="滾動備份存檔數量" Category="App Settings" Type="Combo" Values="None,1,2,3,5,7,10,15,20,30,40" Default="3">
+    <helptext>
+      於主選單載入存檔時，已載入存檔的滾動備份會保留於資料夾（&lt;...&gt;/CavesOfQud/Local/Session）內，最多此數量。
+    </helptext>
+  </option>
+  <option ID="OptionAnalytics" DisplayText="傳送匿名遊戲統計" Category="App Settings" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionDisableSteamInputWarning" Requires="OptionModernUI==Yes,OptionShowAdvancedOptions==Yes" DisplayText="停用輸入裝置警告" Category="App Settings" Type="Checkbox" Default="No"/>
+
+
+  <option ID="OptionDisablePermadeath" Requires="OptionShowAdvancedOptions==Yes" DisplayText="經典模式死亡時不刪除存檔" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionAllowSaveLoad" Requires="OptionShowAdvancedOptions==Yes" DisplayText="啟用存檔與讀檔" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionAllowReallydie" Requires="OptionShowAdvancedOptions==Yes" DisplayText="死亡時提示確認" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionEnablePrereleaseContent" Requires="OptionShowAdvancedOptions==Yes" DisplayText="啟用未完成與不支援的內容" Category="Debug" Type="Checkbox" Default="No" Restart="true"></option>
+  <option ID="OptionDisableDefectLimit" Requires="OptionShowAdvancedOptions==Yes" DisplayText="允許生物擁有多個缺陷" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionStripUIColorText" Requires="OptionShowAdvancedOptions==Yes" DisplayText="去除介面文字的顏色標記" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionEnableColorTextInput" Requires="OptionShowAdvancedOptions==Yes" DisplayText="啟用文字輸入的顏色選單" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionDisableAchievements" Requires="OptionShowAdvancedOptions==Yes" DisplayText="停用成就" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionShowQuickstart" Requires="OptionShowAdvancedOptions==Yes" DisplayText="角色創建時顯示快速開始選項" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionDisablePlayerbrain" Requires="OptionShowAdvancedOptions==Yes" DisplayText="停用對玩家角色的腦部劫持" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionDisableZoneCaching2" Requires="OptionShowAdvancedOptions==Yes" DisplayText="停用區域快取" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionDisableTryLimit" Requires="OptionShowAdvancedOptions==Yes" DisplayText="停用區域建構嘗試次數限制" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionEnableWishRegionNames" Requires="OptionShowAdvancedOptions==Yes" DisplayText="預先生成區域名稱以支援 wish 指令" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionGivesRepShowsCurrentRep" Requires="OptionShowAdvancedOptions==Yes" DisplayText="檢視生物時顯示與其派系的聲望" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionDebugShowConversationNode" Requires="OptionShowAdvancedOptions==Yes" DisplayText="對話時顯示 XML 對話與節點名稱" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionDebugShowFullZoneDuringBuild" Requires="OptionShowAdvancedOptions==Yes" DisplayText="區域建構時顯示完整區域 ID" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionDebugDamagePenetrations" Requires="OptionShowAdvancedOptions==Yes" DisplayText="顯示傷害穿透除錯文字" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionDebugSavingThrows" Requires="OptionShowAdvancedOptions==Yes" DisplayText="顯示豁免擲骰除錯文字" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionDebugGetLostChance" Requires="OptionShowAdvancedOptions==Yes" DisplayText="顯示迷路機率除錯文字" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionDebugStatShift" Requires="OptionShowAdvancedOptions==Yes" DisplayText="顯示屬性變動除錯文字" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionDebugEncounterChance" Requires="OptionShowAdvancedOptions==Yes" DisplayText="顯示遭遇機率除錯文字" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionDebugTravelSpeed" Requires="OptionShowAdvancedOptions==Yes" DisplayText="顯示旅行速度除錯文字" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionDebugInternals" Requires="OptionShowAdvancedOptions==Yes" DisplayText="顯示物件除錯資訊" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionDebugAttitude" Requires="OptionShowAdvancedOptions==Yes" DisplayText="顯示物件態度資訊" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionShowOverlandEncounters" Requires="OptionShowAdvancedOptions==Yes" DisplayText="於世界地圖標示特殊遭遇" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionShowOverlandRegions" Requires="OptionShowAdvancedOptions==Yes" DisplayText="於世界地圖標示生態群系" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionDrawPopulationHintMaps" Requires="OptionShowAdvancedOptions==Yes" DisplayText="建構區域時繪製族群配置提示圖" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionDrawInfluenceMaps" Requires="OptionShowAdvancedOptions==Yes" DisplayText="建構區域時繪製族群配置區域" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionDrawPathfinder" Requires="OptionShowAdvancedOptions==Yes" DisplayText="繪製生物尋路路徑" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionDrawPathfinderHalt" Requires="OptionShowAdvancedOptions==Yes" DisplayText="繪製尋路時等待按鍵" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionDrawNavigationWeightMaps" Requires="OptionShowAdvancedOptions==Yes" DisplayText="每步繪製導航權重圖" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionDrawCASystems" Requires="OptionShowAdvancedOptions==Yes" DisplayText="於地圖生成時繪製細胞自動機" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionShowReachable" Requires="OptionShowAdvancedOptions==Yes" DisplayText="區域生成時繪製可達區域圖" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionDrawZoneSemantics" Requires="OptionShowAdvancedOptions==Yes" DisplayText="建構區域時繪製語義標籤資訊" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionDrawFloodVis" Requires="OptionShowAdvancedOptions==Yes" DisplayText="繪製可見性洪水填充" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionDrawFloodAud" Requires="OptionShowAdvancedOptions==Yes" DisplayText="繪製可聽性洪水填充" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionDrawFloodOlf" Requires="OptionShowAdvancedOptions==Yes" DisplayText="繪製可嗅性洪水填充" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionDrawArcs" Requires="OptionShowAdvancedOptions==Yes" DisplayText="繪製近數回合電弧歷史" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionWriteSoundsToLog" Requires="OptionShowAdvancedOptions==Yes" DisplayText="將播放的音效檔名寫入訊息日誌" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionDisableSoundPreload" Requires="OptionShowAdvancedOptions==Yes" DisplayText="停用音效預載" Category="Debug" Type="Checkbox" Default="Yes"></option>
+  <option ID="OptionInventoryConsistencyCheck" Requires="OptionShowAdvancedOptions==Yes" DisplayText="執行物品欄一致性檢查" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionShowErrorPopups" Requires="OptionShowAdvancedOptions==Yes" DisplayText="顯示錯誤彈窗" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionDisableBindConflictChecking" Requires="OptionShowAdvancedOptions==Yes" DisplayText="重新綁定按鍵時停用衝突檢查" Category="Debug" Type="Checkbox" Default="No"></option>
+  <option ID="OptionBugDeckKeyboardShift" DisplayText="啟用 Steam Deck Shift 鍵錯誤的暫時修正" Category="Debug" Type="Checkbox" Default="No"></option>
+
+</options>

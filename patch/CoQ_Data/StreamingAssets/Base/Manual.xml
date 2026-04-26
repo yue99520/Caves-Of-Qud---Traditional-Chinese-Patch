@@ -1,0 +1,534 @@
+<?xml version="1.0" encoding="utf-8"?>
+<help>
+	<topic name="Quickstart">
+開始遊戲時你應該做的九件事。
+之後可將其餘篇章當作參考手冊。
+
+{{W|1. 四處走走}}
+
+{{?KB|按方向鍵（~CmdMoveN、~CmdMoveE 等）或點擊地圖以移動。}}{{?Gamepad|以 ~UI:Navigate 指示方向，按 ~Take A Step 走一步，或按住 ~Take A Step 持續移動。}}{{?Gamepad|
+你也能用 ~CmdAutoExplore 自動探索地圖。}}
+
+{{W|2. 與物互動}}
+
+走到 NPC 或其他物件旁，按 ~CmdUse。
+
+{{W|3. 觀察事物}}
+
+{{?KB|按 }}~CmdLook 進入「觀看」模式，再以方向鍵移動游標。{{?KB|
+或 {{hotkey|右鍵點擊}} 快速觀看。}}
+
+{{W|4. 使用你的能力}}
+
+{{?KB|點擊螢幕下方能力列上的按鈕，
+或按下其熱鍵。}}{{?Gamepad|以 ~UI:Navigate/left 與 ~UI:Navigate/right 在螢幕下方的能力列瀏覽，
+然後按 ~Use Ability 使用能力。}}
+
+{{W|5. 檢視角色面板}}
+
+{{?KB|按 ~CmdCharacter 檢視角色核心資訊。
+按 ~CmdEquipment 檢視裝備。
+按 ~CmdInventory 檢視物品欄。
+按 ~CmdJournal 檢視日誌。
+按 ~CmdQuests 檢視任務。
+按 ~CmdSkillsPowers 檢視技能。
+按 ~CmdFactions 檢視派系關係。
+
+可用 ~Page Left 與 ~Page Right 在這些頁面間切換。}}{{?Gamepad|按 ~CmdCharacter 檢視角色核心資訊。
+以 ~Page Left 與 ~Page Right 在角色面板的其他頁面間切換。}}
+
+{{W|6. 叫出興趣點清單}}
+
+按 ~CmdMoveToPointOfInterest。
+
+{{W|7. 取得地圖物件的額外資訊}}
+
+按 ~Highlight 開啟疊圖，顯示像是生物敵意
+（紅＝敵對、黃＝中立、綠＝友好）以及
+有趣物品的清晰位置。
+
+{{W|8. 走到另一張地圖}}
+
+走出畫面外，或用 ~CmdMoveU 前往世界地圖。
+
+{{W|9. 攻擊敵人}}
+
+要進行基本攻擊，直接朝敵對生物移動即可。
+或使用攻擊類能力。
+</topic>
+  <topic name="Attributes">
+[[{{C|力量（Strength）}}]]
+力量分數決定你的近戰傷害（透過提升武器穿透）、
+抵抗強制移動的能力，以及負重上限。
+
+[[{{C|敏捷（Agility）}}]]
+敏捷分數決定你近戰與遠程武器的命中率，
+以及閃避攻擊的能力。
+
+[[{{C|強韌（Toughness）}}]]
+強韌分數決定你的生命值上限、
+生命回復速率，以及抵抗中毒與疾病的能力。
+
+[[{{C|智力（Intelligence）}}]]
+智力分數決定你升級時獲得的技能點數，
+以及檢視遺物的能力。
+
+[[{{C|意志（Willpower）}}]]
+意志分數修正主動能力的冷卻時間、
+決定抵抗心智攻擊的能力，並修正
+生命回復速率。
+
+[[{{C|自我（Ego）}}]]
+自我分數決定心智突變的強度、
+你與商人議價的能力，以及支配
+他者意志的能力。
+
+[[{{C|護甲值與閃避值（AV / DV）}}]]
+護甲值（AV）衡量你抵禦命中你的物理攻擊的程度。
+分數越高，敵人的攻擊對你造成嚴重傷害的可能性越低。
+多數角色的初始基礎護甲值為 0。
+
+閃避值（DV）衡量你被物理攻擊命中的可能性。
+分數越高，敵人攻擊命中你的可能性越低。
+你的閃避值受敏捷修正影響。多數角色的初始基礎
+閃避值為 6。
+
+[[{{C|心智抗性（MA）}}]]
+心智抗性（MA）衡量你抵禦心智攻擊的程度，
+就如護甲值衡量你抵禦物理攻擊一樣。
+分數越高，敵人的心智攻擊對你產生嚴重影響的可能性越低。
+你的心智抗性受意志修正影響。多數角色的初始
+基礎心智抗性為 4。
+
+[[{{C|敏捷度（QN）}}]]
+敏捷度衡量你執行每個動作的速度。
+基礎敏捷度為 100。請注意可提升此分數的方式
+非常稀少。
+
+[[{{C|移動速度（MS）}}]]
+移動速度衡量你行走或飛行的速度。
+基礎移動速度為 100。
+
+[[{{C|體溫（T）}}]]
+體溫衡量你的冷熱狀態。若你是
+「寒冷」狀態，敏捷度減半。若是「凍結」，
+無法進行物理動作。若是「燃燒」，每回合受熱傷害
+直到體溫降下。
+
+[[{{C|抗酸}}]]
+抗酸衡量你能消減多少酸傷害。基礎
+抗酸為 0。100 時免疫酸傷害。
+
+[[{{C|抗冷}}]]
+抗冷衡量你能消減多少冷傷害，以及對降溫
+效果的隔絕程度。基礎抗冷為 0。100 時免疫冷
+傷害且體溫無法降低。
+
+[[{{C|抗電}}]]
+抗電衡量你能消減多少電傷害，以及對電流的
+抵抗能力。基礎抗電為 0。100 時免疫電傷害且
+不導電。
+
+[[{{C|抗熱}}]]
+抗熱衡量你能消減多少熱傷害，以及對升溫
+效果的隔絕程度。基礎抗熱為 0。100 時免疫熱
+傷害且體溫無法上升。
+
+</topic>
+  <topic name="Skills">
+你的技能代表你一生習得的能力。
+每棵技能樹各自關聯數項技能。你以你的種姓或職業
+獲得若干起始技能。其餘技能可以技能點購買，技能點
+於每次升級時獲得（智力越高，獲得越多）。
+
+要購買新技能，必須先購買該技能樹的入門技能。
+你必須符合該技能的屬性與能力要求。如果你的種姓
+或職業已賜予某項技能，你也能在沒有入門技能的
+情況下擁有它。
+
+技能往往賦予你主動能力。購買技能後，你可以從
+「管理能力」選單（'a'）使用該主動能力。
+</topic>
+  <topic name="Mutations and Defects">
+突變是賜給庫德居民的特殊生物力量——
+來自外圍居住區的「正統人類」並無突變。突變分為兩類：
+物理與心智。每個突變都有對應的突變分數。
+物理突變的分數，以及由它賦予的主動能力的冷卻時間，
+皆為固定值。另一方面，心智突變的分數會被你的
+自我修正所影響，且其能力的冷卻時間會依你的意志
+每偏離 16 一點而調整 5%。
+
+多數角色起始突變分數為 1。每次升級可獲得
+一點突變點，可用於提升某項突變的分數 +1。
+任何突變的分數不能超過 1 + 角色等級的一半。
+此外，以突變點提升的最高分數上限為 10，
+但心智突變的分數可因自我加成而超過 10。
+
+或者，可花費 4 點突變點，從三個隨機提供的
+突變中選擇一項新突變。所選突變起始分數為 1。
+若你是嵌合者，提供的是物理突變；
+若你是靈能者，提供的是心智突變；
+否則為三個完全隨機的突變。突變往往會賦予你
+主動能力。獲得突變後可從「管理能力」選單（'a'）
+使用之。
+
+缺陷是以負面效果為主的突變。某些突變者起始
+帶有一項缺陷。缺陷沒有分數。
+</topic>
+  <topic name="Artifacts">
+遺物指那些科技複雜到庫德多數居民無法理解的
+物品。未鑑定的遺物在你眼中會顯示為
+「奇異遺物」。你可檢視遺物以嘗試鑑定。
+若成功，會縮小該遺物功能的可能性
+（例如原為「棍棒」可能被識別為「步槍」）。
+最終你可能完全鑑定該遺物。但每次嘗試鑑定失敗，
+都有微小機率使其損壞。鑑定成功率取決於
+你的智力分數。
+</topic>
+  <topic name="Tonics">
+藥劑是各式化學配方，能以多種方式增強你的心智
+與物理屬性。它們屬於遺物，因此必須先成功鑑定才能
+理解其功能。在某種藥劑作用期間飲用另一種藥劑很
+危險；每多飲一種，藥劑彼此產生不良反應的機率就
+更高。你的強韌分數越高，多次飲用藥劑而不出現
+不良效果的機率就越大。
+
+藥劑對「正統人類」的效果比對突變人更強。
+此外，由於突變者的體內化學本質不穩定，
+突變者飲用藥劑時有 5% 機率反而出現不良效果。
+
+藥劑可以用「修補」技能調製。除了位元之外，
+調配藥劑常需要天然食材。
+</topic>
+  <topic name="Weapons and Armor">
+[[{{C|武器}}]]
+每件武器有穿透值與傷害值
+（例如 {{C|&#x1A;}}4，{{R|&#x3;}}1d4）。近戰武器的穿透值
+與你的力量分數有關，但會被武器材質設下上限
+（'l'ook 觀看武器即可看到穿透上限）。遠程武器則具有
+固定穿透值，不受力量影響。
+武器可能修改其他屬性；以 'l'ook 觀看可完整了解。
+
+[[{{C|護甲}}]]
+多數護甲都有護甲值與閃避值
+（例如 {{b|&#x4;}}4 {{K|&#x9;}}4），會分別加到你自己的 {{b|&#x4;}}AV 與 {{K|&#x9;}}DV 上（見 {{g|屬性}}）。
+護甲也可能修改其他屬性；以 'l'ook 觀看可完整了解。
+</topic>
+  <topic name="Combat">
+[[{{C|近戰}}]]
+近戰是兩名相鄰對手之間以劍、匕首、斧、棍等
+標準近戰武器進行的戰鬥。要攻擊相鄰的敵對對手，
+直接朝其方向移動即可。要攻擊其他目標，例如非敵對
+的對手或牆壁，按住 'control' 並朝該方向移動。
+
+對目標進行近戰攻擊時，會依下列順序進行：
+
+[[{{c|1. 判定是否命中目標。}}]]
+你的命中擲骰為 1d20 加上敏捷修正，再加上武器或技能
+能力給予的加成。若該結果超過敵方的閃避值（DV），
+即為命中。目標頭上的空圓圖示表示你的攻擊未命中。
+
+[[{{c|2. 判定盾牌格擋是否發生。}}]]
+若目標持盾，基本有 25% 機率以盾格擋，並隨技能提升。
+成功格擋會將盾的護甲值加到目標於該攻擊的護甲值上。
+
+[[{{c|3. 判定攻擊穿透目標護甲的程度。}}]]
+每件武器都有穿透值（例如 {{C|&#x1A;}}4）。此值代表武器
+通常可輕鬆穿透的護甲值。若武器穿透值遠高於目標
+護甲值，可能多次穿透。每次穿透造成等同於武器
+傷害值（例如 {{R|&#x3;}}1d4）的傷害。目標頭上的實心圓
+表示命中但未穿透。心型圖示表示命中且穿透。
+
+[[{{c|4. 判定是否進行多次攻擊。}}]]
+你有 15% 機率以副手進行額外一次攻擊。
+具有多肢的角色可進行更多次額外攻擊。
+
+[[{{C|遠程戰鬥}}]]
+遠程戰鬥是兩名對手以弓、手槍、步槍等遠程武器
+進行的戰鬥。要進行遠程攻擊，按 'f' 瞄準你的武器，
+再按 'f' 開火。
+
+進行遠程攻擊時，會依下列順序進行：
+
+[[{{c|1. 判定遠程武器的彈道。}}]]
+彈道偏離預期路徑的程度由你的敏捷分數與武器的
+精準度決定。
+
+[[{{c|2. 命中該彈道上第一個中型或更大的物件。}}]]
+
+[[{{c|3. 判定彈頭穿透目標護甲的程度。}}]]
+判定方式與近戰攻擊相同。
+
+[[{{c|4. 判定是否進行多次攻擊。}}]]
+某些能力允許你以特定遠程武器射出多發。
+
+若你正與多個敵對對手陷入近戰，每次遠程攻擊
+有 50% 機率失準（向左或向右偏 45 度）。
+</topic>
+  <topic name="Saving Throws">
+某些效果或能力會要求生物進行豁免擲骰，否則
+承擔後果。每個豁免擲骰都關聯一項屬性與一個難度。
+要通過豁免，擲 1d20 並加上對應屬性修正。
+若該數值大於或等於難度，即為通過；否則失敗。
+某些對抗生物能力的豁免，會將該生物的對應屬性
+修正加到難度上。
+</topic>
+
+  <topic name="Action Costs">
+做一件事所需的時間以「行動代價」衡量。
+多數動作的行動代價為 1000。你的敏捷度
+提升你回復行動代價的速率，使你能比較
+慢的生物行動更多次。
+
+某些技能、突變或裝備能讓你以較低或零代價
+完成特定動作。
+</topic>
+<topic name="Credits">
+
+                                 [[{{C|Created by}}
+                      Brian Bucklew and Jason Grinblat
+
+
+              QA &amp;&amp; Additional Design - Nick Decapua
+              Additional Programming - Corey Frang
+                               Music - Craig Hamilton
+                                  QA - Autumn McDonell
+              Additional Programming - Bastia Rosen
+         Additional Writing &amp;&amp; Design - Caelyn Sandel
+                    Additional Music - Brandon Tanner
+                            Tile Art - Samuel Wilson
+                Additional UI Design - Polat Yarisci
+                        Sound Design - A Shell in the Pit
+            QA, Additional Design, &amp;&amp;
+              Additional Programming - Thaumatic Systems
+                       Legal Counsel - Thomas C. Allison, P.A.
+
+                      Background Art - Cyril van der Haegen
+                            Logo Art - Laura &amp;&amp; Jeff Bucholtz
+                Community Management - Ivy Melinda &amp;&amp; the mayor team
+
+
+                                {{C|Published by}}
+                                Kitfox Games
+
+                                Tina Liu
+                                Xin Ran Liu
+                                Alexandra Orlando
+                                Tanya X. Short
+
+
+                                {{C|Special thanks}}
+                                Ashenai
+                                Riley Vincent
+                                Gibbed
+                                Floorislava
+                                Dr Amazing
+                                Devonaut
+                                Vaos
+                                Tyskil
+                                Lakren
+                                Stelas
+                                Social Animal
+                                Contra Duck
+                                Saberwulf
+                                Megaflare
+                                Doctorfrog
+                                Palecur
+                                NovaPolice
+                                Mirdath
+                                The Glow
+                                Dyzzy
+                                Schister
+                                Lazybuttons
+                                Colonp
+                                Niff
+                                Matterhorn
+                                Clamiam
+                                Donraj
+                                Randy Marsh
+                                Rabbi
+                                Getter77
+                                Capuchin
+                                Wafflecopter
+                                Nomikos
+                                Magitek
+                                Andrew Smash
+                                Vastin
+                                Frumple
+                                Sappho
+                                Soulwynd
+                                Cpbpunch
+                                Tarran
+                                Brian Turcotte
+                                Oryx
+                                Jim Shepard, Dungeonmans
+                                MightyMerch
+                                Eva Problems, Carbide Chef
+                                a nonsense bird
+                                Tarn &amp;&amp; Zach Adams
+
+
+                                {{C|Patrons}}
+                                Reed (mutated human) and Tiffany (rabbit)
+                                epsalon
+                                Tim Linscott
+                                Cody, The Rat
+                                iconmaster
+                                Coal
+                                Reuben Eadon
+                                Goldkin
+                                mdct
+                                Rusted Jake Matz
+                                Benjamin T. Steed
+                                Xerkie!
+                                Dij
+                                LongueVanne
+                                50RCERESS
+                                Chef Agate Severance Star
+                                awful_falafel
+                                Jonny Robertson
+                                Ian Wall
+                                Orion Perruc-Reyes
+                                Ryan Orlando (Fat Thunder)
+                                FS Colley
+                                Asunaro
+                                Trevor Clack
+                                Gillian Eggleston
+                                Nerem
+                                Somsnosa
+                                Ivy Sly
+                                livelongcoffee
+                                SMB64 (Koshi)
+                                NO Press
+                                EveryZig314
+                                Floopygapples
+                                Eric Hulen
+                                Caine DeWitt
+                                Eric Anthony Rodriguez
+                                Nathaniel Krell
+                                Boo-cher
+                                Pax Frank
+                                Matteo De Cristofaro
+                                Meo
+                                Boyarde Roneen
+                                wastrel
+                                Drew Kerrigan
+                                Jordan Wood
+                                Kasey Patrick Morgan
+                                Callum Love
+                                Petrichor "petrak@7604"
+                                Devon Cupo
+                                Big Simple
+                                Kevin Orren
+                                Lennart Schefe
+                                Beemancer
+                                Lady Eithn&#130;, Queen of Brokilon
+                                Nic Gard
+                                NeroPrime
+                                InfiniteTidalWave
+                                Aveon Zero
+                                Joshua Southerland
+                                _tr
+                                James Earle
+                                Nick Correale
+                                Micha&#143;‚ Byczko
+                                Reuben Eadon
+                                Shane Allcroft
+                                Aidan Page
+                                Earthly Delights Ogdo
+                                John Szevin
+                                Shane Allcroft
+                                Kelly Joyce
+                                Cleo Lamb
+                                Mike Sipior
+                                James Canter
+                                Joshua Buckley
+                                Qingyao Sun
+                                CHOWARD
+                                Luke J.
+                                Gobi Silverfrog, siver and gold goddess
+                                Ethan Rigby
+                                Ethan "Kobold" CB
+                                Maria Ross Colton Chamberlin
+                                {{w-W-Y-Y-Y-Y-Y-W-w sequence|Paingouin}} "Jordan B."
+                                James Lagervall
+                                Doug "Severian" Callahan
+                                Leo Durante
+                                Rarden
+                                Ray ({{r|books}})
+                                awful_falafel
+                                ambersand
+                                dmajorduckie
+                                Lukas Wagner (K&#148;nig Muskelmagen)
+                                Marek Pohlodek
+                                Kamille Rose
+                                Retes;Nome
+                                Sabboth Ochoa
+                                Almea
+                                Caleb Ulichney
+                                Visnex
+                                CreativeCorpse
+                                Kelly Vincent
+                                Teagan Erika Stephanie Strickland
+                                Mirthful Sloth
+                                beepy roboticvenusian (enchiridion)
+                                AvianAnarchy
+                                Gavin Conover
+
+
+                       {{C|繁體中文化}}
+                            Caves of Qud 繁中補丁
+                                  v0.1
+                  字體承蒙 lofucc/caves-of-qud-chinese 釋出之社區資源
+
+  ]]
+</topic>
+<topic name="Open Source Licenses">
+[[{{c|License for Harmony (https://github.com/pardeike/Harmony)}}
+  {{W|MIT License}}
+
+  Copyright (c) 2017 Andreas Pardeike
+
+{{c|License for FuzzySharp (https://github.com/JakeBayer/FuzzySharp)}}
+  {{W|MIT License}}
+
+  Copyright (c) 2018
+
+{{c|License for UnityStandaloneFileBrowser
+ (https://github.com/gkngkc/UnityStandaloneFileBrowser)}}
+  {{W|MIT License}}
+
+  Copyright (c) 2017 Gökhan Gökçe
+
+{{c|License for ZString (https://github.com/Cysharp/ZString)}}
+  {{W|MIT License}}
+
+  Copyright (c) 2020 Yoshifumi Kawai / Cysharp, Inc.
+
+{{c|License for UniTask (https://github.com/Cysharp/UniTask)}}
+  {{W|MIT License}}
+
+  Copyright (c) 2019 Yoshifumi Kawai / Cysharp, Inc.
+
+
+{{W|MIT License}} {{c|- Full Text}}
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this software and associated documentation files (the "Software"), to deal
+  in the Software without restriction, including without limitation the rights
+  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  copies of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in all
+  copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+  SOFTWARE.]]
+
+</topic>
+</help>

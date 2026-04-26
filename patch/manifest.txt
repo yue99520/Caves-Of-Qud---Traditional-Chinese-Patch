@@ -1,0 +1,22 @@
+; manifest.txt - 補丁要覆蓋到遊戲目錄的相對路徑清單
+; 一行一個路徑，相對於遊戲根目錄（含 CoQ.exe 的資料夾）
+; 前綴 ; 為註解，空行會略過
+; install.bat / uninstall.bat / verify.bat 會讀取此檔
+;
+; v0.1 起步檔案：
+CoQ_Data\StreamingAssets\Base\Manual.xml
+CoQ_Data\StreamingAssets\Base\Skills.xml
+CoQ_Data\StreamingAssets\Base\Mutations.xml
+CoQ_Data\StreamingAssets\Base\Genders.xml
+CoQ_Data\StreamingAssets\Base\PronounSets.xml
+CoQ_Data\StreamingAssets\Base\Options.xml
+CoQ_Data\StreamingAssets\Base\EmbarkModules.xml
+CoQ_Data\StreamingAssets\Base\Quests.xml
+CoQ_Data\StreamingAssets\Base\Genotypes.xml
+CoQ_Data\StreamingAssets\Base\Factions.xml
+CoQ_Data\StreamingAssets\Base\ObjectBlueprints\Items.xml
+CoQ_Data\StreamingAssets\Base\ObjectBlueprints\Foods.xml
+CoQ_Data\StreamingAssets\Base\ObjectBlueprints\Creatures.xml
+;
+; 字體（INSTALL_FONT=1 時生效）：
+CoQ_Data\sharedassets0.assets

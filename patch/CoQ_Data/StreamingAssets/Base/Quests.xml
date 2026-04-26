@@ -1,0 +1,542 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<quests>
+
+  <quest Name="水藤遭何物啃食？" Factions="Joppa" Reputation="200" Level="1" Achievement="ACH_COMPLETE_WATERVINE"
+         Accomplishment="你解開水藤遭啃食之謎，並向喬帕的村民警示蓋施一族。"
+         Hagiograph="於 =year= 年 =month= 月，=name= 行於鉻拱之下，擊退蓋施幼蟲群，治癒了枯萎的作物。"
+         HagiographCategory="DoesSomethingRad"
+         Gospel="於血腥的紅石之役，=name= 對戰蓋施幼蟲與狒狒聯軍，解放了喬帕村民。為頌揚 =player.t's= 之功，世人 &lt;spice.history.gospels.Celebration.LateSultanate.!random&gt;。">
+
+    <step Name="前往紅石" XP="50">
+      <text>北行兩帕剌散至喬帕之外的紅石。</text>
+    </step>
+
+    <step Name="尋出害蟲" XP="100">
+      <text>找出啃食喬帕水藤的生物。</text>
+    </step>
+
+    <step Name="取得屍骸" XP="100">
+      <text>從其中一隻生物身上取得一具屍骸。</text>
+    </step>
+
+    <step Name="攜屍返回" XP="750">
+      <text>帶著水藤害蟲的屍骸返回喬帕。</text>
+    </step>
+
+  </quest>
+
+  <quest Name="喚醒因德里克斯" Level="20"
+         Factions="Kyakukya,Wardens" Reputation="100"
+         Hagiograph="蒙天垂憐！=name= 自蓊鬱叢林中尋回一片黑色玻璃殘片，歸還那以其電路為生的機械山羊。"
+         HagiographCategory="FindsObject"
+         Gospel="於凱亞庫亞近郊的叢林漫遊時，=name= 夢見 =player.subjective= 環繞一顆暗星，於其遼闊吸積盤中堆疊起自我之磚石。自此，=name= 隨身攜著一塊無星的三角稜鏡。">
+
+    <step Name="尋找瑪門·蝕魂者" XP="1000">
+      <text>前往羊人村落，尋找瑪門·蝕魂者。</text>
+    </step>
+
+    <step Name="取回紫紅稜鏡" XP="3250">
+      <text>將紫紅稜鏡歸還守望者因德里克斯。</text>
+    </step>
+
+  </quest>
+
+  <quest Name="為阿吉夫覓一件小玩意" Level="3" System="ArgyveKnicknackSystem"
+         Accomplishment="你為一位老者帶回了小擺飾。"
+         Hagiograph="於水與藤的神殿之內，=name= 教曉一位老者鉻金屬的價值。"
+         HagiographCategory="Trysts"
+         Gospel="&lt;spice.elements.entity$elements[random].weddingConditions.!random.capitalize&gt;，=name= 與阿吉夫成婚，自此奠定了 =player.possessive= 與修補匠公會的情誼。">
+
+    <step Name="尋找小玩意" XP="0">
+      <text>於喬帕周邊地帶搜尋一件遺物。</text>
+    </step>
+
+    <step Name="返回阿吉夫處" XP="75">
+      <text>將遺物帶回給阿吉夫。</text>
+    </step>
+
+  </quest>
+
+  <quest Name="再為阿吉夫覓一件小玩意" Level="5" System="ArgyveAnotherKnicknackSystem"
+         Accomplishment="你又為那位老者帶回了一件小擺飾。"
+         Hagiograph="於高懸的鹽日之下、鋼鐵的陰影中，=name= 教曉一位老者鉻金屬的價值。"
+         HagiographCategory="Trysts"
+         Gospel="&lt;spice.elements.entity$elements[random].weddingConditions.!random.capitalize&gt;，=name= 二度與阿吉夫成婚，鞏固了 =player.possessive= 與修補匠公會的情誼。">
+
+    <step Name="再覓一件小玩意" XP="0">
+			<text>於喬帕周邊地帶再搜一件遺物。</text>
+    </step>
+
+    <step Name="返回阿吉夫處" XP="150">
+      <text>將遺物攜回給阿吉夫。</text>
+    </step>
+
+  </quest>
+
+  <quest Name="詭線導管……尤里卡！" Level="7" System="WeirdwireConduitSystem"
+         Accomplishment="在你的協助下，阿吉夫探得一道奇異訊號。"
+		 Achievement="ACH_WEIRDWIRE_CONDUIT"
+         Hagiograph="蒙澤鄉之兆，=name= 發明了詭線導管，探得了一道隱匿的訊號。"
+         HagiographCategory="CreatesSomething"
+         Gospel="於喬帕綠洲小村附近一座偏僻工坊內，=name= 與 =player.possessive= 學徒阿吉夫合製出一具奇巧裝置；它喚出隆隆鼓聲與灼熱電線的氣息。他們名之為「詭線導管」。">
+
+    <step Name="尋找 200 呎電線" XP="0">
+      <text>於喬帕東方的鏽井之中，搜尋 200 呎長的電線。</text>
+    </step>
+
+    <step Name="返回阿吉夫處" XP="500">
+      <text>把電線送交阿吉夫。</text>
+    </step>
+  </quest>
+
+  <quest Name="頌歌獻給巴拉斯魯姆" Level="10"
+         Accomplishment="你於礫關內的巴拉斯魯姆派飛地與其族人對話。"
+         Hagiograph="=name= 為居於地底的安寧刺羽熊提筆撰歌，吟誦頌讚。"
+         HagiographCategory="CreatesSomething"
+         Gospel="漫遊西陲叢林之際，=name= 偶遇一族烏什比正進行祕密儀式。因 =player.t's= 圓盤般的雙眸，他們將 =name= 接納入族，並將祕奧傳予 =player.objective=。">
+
+    <step Name="前往礫關" XP="500">
+      <text>前往喬帕東北方那處傾頹的地下大門。</text>
+    </step>
+
+    <step Name="尋出巴拉斯魯姆派飛地" XP="250">
+      <text>於礫關之內找出巴拉斯魯姆派的飛地。</text>
+    </step>
+
+    <step Name="與巴拉斯魯姆派交談" XP="500">
+      <text>向巴拉斯魯姆派詢問阿吉夫所偵得的奇異訊號。</text>
+    </step>
+  </quest>
+
+  <quest Name="噪訊中的訊號" Level="10"
+         Accomplishment="你於礫關內的巴拉斯魯姆派飛地與其族人對話。"
+         Hagiograph="=name= 為居於地底的安寧刺羽熊提筆撰歌，吟誦頌讚。"
+         HagiographCategory="CreatesSomething"
+         Gospel="漫遊西陲叢林之際，=name= 偶遇一族烏什比正進行祕密儀式。因 =player.t's= 圓盤般的雙眸，他們將 =name= 接納入族，並將祕奧傳予 =player.objective=。">
+
+    <step Name="前往礫關" XP="500">
+      <text>前往西方叢林那處傾頹的地下大門。</text>
+    </step>
+
+    <step Name="尋出巴拉斯魯姆派飛地" XP="250">
+      <text>於礫關之內找出巴拉斯魯姆派的飛地。</text>
+    </step>
+
+    <step Name="與巴拉斯魯姆派交談" XP="500">
+      <text>向巴拉斯魯姆派詢問那道奇異訊號。</text>
+    </step>
+  </quest>
+
+  <quest Name="不只是一縷願靈" Level="10" BonusAtLevel="12,18" System="WillingSpiritSystem" Factions="Barathrumites" Reputation="100"
+         Accomplishment="你勇闖各各他，於巴拉斯魯姆派之前展現了你的本領。"
+		 Achievement="ACH_WILLING_SPIRIT"
+         Hagiograph="於 =year= 年 =month= 月，=name= 自各各他的廢料井中破甕而出，凱旋淋漓，渾身染滿黏液。"
+         HagiographCategory="DoesSomethingRad"
+         Gospel="漫遊西陲叢林之際，=name= 偶遇一族烏什比正進行祕密儀式。因 =player.t's= 沾黏渾身的污濁黏液，他們將 =name= 接納入族，並將祕奧傳予 =player.objective=。">
+
+    <step Name="前往各各他" XP="250">
+      <text>前往礫關以北的巨大洞窟──各各他。</text>
+    </step>
+
+    <step Name="尋一具失能的旅機人" XP="250">
+      <text>於各各他的廢墟中，尋一具失能的旅機人。</text>
+    </step>
+
+    <step Name="修復旅機人" XP="250">
+      <text>修復該具旅機人。</text>
+    </step>
+
+    <step Name="返回礫關" XP="1250">
+      <text>帶著旅機人返回礫關，與巴拉斯魯姆派族人對話。</text>
+    </step>
+  </quest>
+
+  <quest Name="解碼訊號" Level="15" Factions="Barathrumites" Reputation="100"
+         Accomplishment="你於磐石聖殿與神石對話，解開了那道神祕訊號。"
+		 Achievement="ACH_DECODING_SIGNAL"
+         Hagiograph="勇哉！=name= 縱身躍入一道豁開的冰崖之口，以聖言與神石交談。"
+         HagiographCategory="AppeasesBaetyl"
+         Gospel="於一座巨大的冰塊之中，=name= 與一塊迸放火花的神石互換低語誓言，奠定了 =player.possessive= 與機械神論者的情誼。">
+
+    <step Name="將 Q 女孩的指令燒入資料碟" XP="250">
+      <text>於工坊內向 Q 女孩開口，請她將給神石的指令編入資料碟。</text>
+    </step>
+    <step Name="尋出貝薩斯達‧蘇薩的機械神論者要塞" XP="2500">
+      <text>北行至巨大洞穴貝薩斯達‧蘇薩，尋出機械神論者的神殿。</text>
+    </step>
+
+    <step Name="解碼訊號" XP="4000">
+      <text>潛入機械神論者要塞，與神石對話，解開訊號。</text>
+    </step>
+
+    <step Name="返回礫關" XP="6000">
+      <text>返回礫關，與奧索對話。</text>
+    </step>
+  </quest>
+
+  <quest Name="哦，輝煌的舍金納！" Level="3" System="TravelToStiltSystem"
+         Accomplishment="承一名信徒之薦，你訪見了六日竹高的商集與大教堂。"
+         Hagiograph="=name= 跋涉鹽原，朝西北而行，抵達六日竹高的商集與大教堂。竹高之民於彼處詠唱頌詩，獻於蘇丹。"
+         HagiographCategory="VisitsLocation"
+         Gospel="跋涉空曠的鹽地之後，=name= 行至六日竹高的商集與大教堂。於彼處，=player.subjective= 與機械神論者結下情誼，將一件遺物投入聖井。">
+
+    <step Name="朝聖六日竹高" XP="1500">
+      <text>跋涉大鹽漠以訪商集與機械神論者大教堂；那裡有信徒請你獻上一件小擺飾。</text>
+    </step>
+
+  </quest>
+
+  <quest Name="奧蒙波奇之伯" Level="20" System="OmonporchEarlSystem" Factions="Barathrumites" Reputation="100"
+         Accomplishment="你處置了阿斯佛德爾，奪下了紡錘基座的領地。"
+		 Achievement="ACH_OMONPORCH_EARL"
+         Hagiograph="於 =year= 年 =month= 月，=name= 任命「俏麗的」阿斯佛德爾為奧蒙波奇之伯、紡錘要塞之護法。"
+         HagiographCategory="Treats"
+         Gospel="於 =year= 年，=name= 任命腐敗的官員阿斯佛德爾為奧蒙波奇之伯與大臣。其於彼地以 =player.t's= 之名，下令奉行 &lt;spice.elements.entity$elements[random].practices.!random&gt;。">
+
+    <step Name="前往奧蒙波奇" XP="1000">
+      <text>北行前往奧蒙波奇的紡錘。</text>
+    </step>
+
+    <step Name="奪下紡錘" XP="1000">
+      <text>奪下紡錘下方的領地。</text>
+    </step>
+
+    <step Name="返回礫關" XP="5000">
+      <text>返回礫關，回報你的功業。</text>
+    </step>
+  </quest>
+
+  <quest Name="墓間思緒" Level="20">
+    <step Name="探查震動">
+      <text>登入主機，掃描飛地周邊的頁岩。</text>
+    </step>
+
+    <step Name="與奧索對話">
+      <text>透過主機室對講機或當面與奧索對話。</text>
+    </step>
+  </quest>
+
+  <quest Name="揭起戰旗" Level="20"
+         Accomplishment="你勇守礫關，擊退了純粹聖殿的襲擊。"
+		 Achievement="ACH_CALL_TO_ARMS"
+         Hagiograph="=name= 將一營「子嗣」與「女兒」自巨大主機上轟然摔碎，神殿四周盡灑滿了玻璃與鎵金。"
+         HagiographCategory="Slays"
+         Gospel="於 =year= 年 =month= 月，=name= 於血腥的礫關之役決定性地擊敗聖殿聯軍。礫關被熾熱的鎵金與碎玻璃毀得面目全非，自此改名為「奧索之墓」。">
+
+    <step Name="籌備防禦" Optional="true">
+      <text>啟動雷射砲台、力場投射器、超頻鉻僕，並啟動羅丹尼斯 Y，以應對純粹聖殿的進攻。</text>
+    </step>
+
+    <step Name="守衛礫關">
+      <text>抵禦來犯之敵，守衛礫關。</text>
+    </step>
+  </quest>
+
+  <quest Name="評估" Level="20">
+    <step Name="與奧索對話" XP="10000">
+      <text>與奧索對話，評估這次襲擊所造成的傷亡。</text>
+    </step>
+  </quest>
+
+  <quest Name="想必是帕克斯‧克朗格？" Level="25" System="PaxKlanqIPresumeSystem"  Factions="Barathrumites" Reputation="100"
+         Accomplishment="你行過珊瑚之路，說服了菌類奇才帕克斯‧克朗格依 Q 女孩之圖製造一具電池。"
+		 Achievement="ACH_PAX_KLANQ"
+         Hagiograph="於太空虛漠之中，「磚匠」=name= 以星磚築起珊瑚之路，並以聖言與一菌交談。"
+         HagiographCategory="CreatesSomething"
+         Gospel="於一座由珊瑚與菌肉構成的超維度教堂中，=name= 與帕克斯‧克朗格成婚，奠定了 =player.possessive= 與菌類的情誼。">
+
+    <step Name="向 Q 女孩取得攀登者之圖" XP="250">
+      <text>取得攀登者的設計圖，以送交帕克斯‧克朗格。</text>
+    </step>
+
+    <step Name="尋彩虹之心" XP="1500">
+      <text>解開謎題的第一段。</text>
+    </step>
+
+    <step Name="食神之肉" XP="1500">
+      <text>解開謎題的第二段。</text>
+    </step>
+
+    <step Name="行珊瑚之路" XP="1500">
+      <text>解開謎題的第三段。</text>
+    </step>
+
+    <step Name="說服帕克斯‧克朗格製造攀登者" XP="1500">
+      <text>使帕克斯‧克朗格答允，依 Q 女孩之圖製造攀登者。</text>
+    </step>
+
+    <step Name="返回礫關" XP="4000">
+      <text>返回礫關，與巴拉斯魯姆對話。</text>
+    </step>
+  </quest>
+
+  <quest Name="風中花瓣" System="PetalsOnTheWindSystem"
+         Accomplishment="應一名鹿親流亡者之託，你前往隱村貝拉，調查一樁謎團。"
+         Hagiograph="慈悲的 =name= 應一鹿親流亡者之託，介入了草甸之事。蘇丹懷仁慈以治世！"
+         HagiographCategory="MeetsWithCounselors"
+         Gospel="於 &lt;spice.time.partsOfDay.!random&gt;、&lt;spice.commonPhrases.strange.!random.article&gt; 而蔚滿草甸的天穹之下，貝拉的鹿親望見地平線浮起一道形如巨鏡之像。那是 =name=；待 =player.subjective= 抵達後，鹿親為 =player.objective= 立碑，自此尊稱 =player.objective= 為「鏡之肯德人」。">
+
+    <step Name="探查貝拉" XP="250">
+      <text>前往隱村貝拉，調查當地的疑難。</text>
+    </step>
+
+  </quest>
+
+  <quest Name="尋找艾斯欣德"
+         Accomplishment="你於一棵中空樹中尋得鹿親流亡者艾斯欣德與她的姊妹。"
+         Hagiograph="銘記！=name= 斥責流亡者艾斯欣德棄其使命；自此，她被稱為「謙卑的艾斯欣德」。"
+         HagiographCategory="Slays"
+         Gospel="於 =year= 年 =month= 月，被指控的艾斯欣德為了鹿親傳家寶金德里希之所在，向 =name= 發起決鬥挑戰。=name= 勝之，並斥責艾斯欣德返回貝拉。">
+
+    <step Name="尋找艾斯欣德" XP="250">
+      <text>尋出艾斯欣德，並取回金德里希。</text>
+    </step>
+
+    <step Name="與守望者妮拉欣德對話" XP="0" Optional="true">
+      <text>與妮拉欣德守望者對話──她與艾斯欣德是密友。</text>
+    </step>
+
+    <step Name="回報艾斯欣德的下落" XP="250">
+      <text>找凱，告知艾斯欣德的消息。</text>
+    </step>
+
+  </quest>
+
+  <quest Name="愛與懼"
+         Accomplishment="你尋得並送回了一首被丟棄的情詩。"
+		 Achievement="ACH_BEY_LAH_SONNET"
+         Hagiograph="=name= 之臨在如此啟人，連謙卑的艾斯欣德亦得救贖，最終向貝拉的至剛之士求婚！"
+         HagiographCategory="Trysts"
+         Gospel="於一節燒空的樹樁之心，=name= 與艾斯欣德及守望者妮拉欣德雙雙成婚，奠定了 =player.possessive= 與貝拉鹿親的情誼。">
+
+	<step Name="搶救命懸一線的愛" XP="250" Optional="true">
+	  <text>在那對戀人的命運被定下之前出手介入。</text>
+	</step>
+
+    <step Name="送回情詩" XP="50">
+      <text>把那張皺巴巴的紙交給作者或預定的收信人。</text>
+    </step>
+
+  </quest>
+
+  <quest Name="親與族"
+         Accomplishment="無論為福為禍，你解開了金德里希失蹤之謎，並協助守望者妮拉欣德主持公道。"
+         Hagiograph="神聖的救主！=name= 為苦難中的貝拉鹿親草甸帶來了和平與興盛。"
+         HagiographCategory="BecomesLoved"
+         Gospel="挺身對抗賊與其後的權勢，=name= 於貝拉領導了一場調查。憑 =player.t's= &lt;spice.elements.entity$elements[random].adjectives.!random&gt; 的機智，妮拉欣德守望者得以正當地伸張正義。">
+
+    <step Name="向妮拉欣德守望者通報" XP="250">
+      <text>告知貝拉守望者：金德里希失竊一事仍有疑點。</text>
+    </step>
+
+    <step Name="蒐齊所有證據" XP="250" Optional="true">
+      <text>蒐集所有可能指出竊賊的證據。</text>
+    </step>
+
+    <step Name="指認竊賊" XP="1000">
+      <text>持證據向妮拉欣德守望者指認竊取金德里希之人。</text>
+    </step>
+  </quest>
+
+  <quest Name="埋藏的觀者"
+         Accomplishment="你訪見了一群棲於墓中的莫潘戈。"
+         Hagiograph="於奧蒙波奇食客之墓的深處，=name= 偶遇一族莫潘戈正進行祕密儀式。他們將蘇丹接納入族，並將祕奧傳予 =player.objective=。"
+         HagiographCategory="Treats"
+         Gospel="於奧蒙波奇食客之墓的深處，=name= 偶遇一族莫潘戈正進行祕密儀式。他們將 =sultanTerm= 接納入族，並將祕奧傳予 =player.objective=。">
+
+    <step Name="訪見食客之墓的莫潘戈聚落" XP="2000">
+      <text>於西北方的地下墓穴中尋友善的砲塔維薇拉，告訴她是佐索姆派你來的。</text>
+    </step>
+  </quest>
+
+  <quest Name="磨損的所愛" System="FrayingFavoritesSystem">
+
+    <step Name="與雷巴對話" XP="500">
+      <text>向雷巴詢問他與那件令人厭惡的器物的遭遇。</text>
+    </step>
+
+    <step Name="奪回令人厭惡的器物" XP="4000">
+      <text>於族人墓穴中尋出 k-戈尼農，奪回那件令人厭惡的器物。</text>
+    </step>
+
+    <step Name="與觀者對話" XP="0" Optional="true">
+      <text>向莫潘戈觀者達多戈姆、多優巴、佳米優、約納詢問那件器物。</text>
+    </step>
+
+    <step Name="使用該器物" XP="4000">
+      <text>選擇最妥善的方式運用那件令人厭惡的器物。</text>
+    </step>
+
+  </quest>
+
+  <quest Name="食客之墓" Level="30" Factions="Barathrumites" Reputation="100"
+         Accomplishment="你成功停掉了紡錘的磁場，自食客之墓返回。"
+		 Achievement="ACH_EATER_TOMB"
+  >
+
+    <step Name="奪回死亡之印" XP="2500">
+      <text>奪回食客為亡者所用的失落聖印。</text>
+    </step>
+
+    <step Name="刻下印記" XP="2500">
+      <text>將該印紋刺於己身。</text>
+    </step>
+
+    <step Name="入食客之墓" XP="2500">
+      <text>叩開封閉的墓門。</text>
+    </step>
+
+    <step Name="登墓而入光明陰府" XP="2500">
+      <text>登上墓階，尋雷舍夫的陵寢。並由其中發現通往光明陰府之徑。</text>
+    </step>
+
+    <step Name="關掉紡錘的磁場" XP="2500">
+      <text>進入紡錘的控制單元，將磁場關閉。</text>
+    </step>
+
+    <step Name="返回礫關" XP="7500">
+      <text>返回礫關，與巴拉斯魯姆對話。</text>
+    </step>
+  </quest>
+
+  <quest Name="降落地" Level="35" Factions="Newly Sentient Beings" Reputation="300" System="LandingPadsSystem" Achievement="ACH_SLYNTH_HOME">
+    <step Name="探訪聚落">
+      <text>說服至少三個聚落的領袖，為史林斯一族提供庇護。</text>
+    </step>
+    <step Name="候選庇護地">
+      <text>下列派系已同意收容史林斯。</text>
+    </step>
+    <step Name="召集史林斯抉擇">
+      <text>告訴薩，召集史林斯一族並做出決定。</text>
+    </step>
+  </quest>
+
+  <quest Name="返回水耕場" Level="35">
+    <step Name="返回水耕場">
+      <text>待史林斯抵達新家園後，於水耕場與薩對話。</text>
+    </step>
+  </quest>
+
+	<quest Name="若、則、否則" Level="40" Factions="Chavvah" Reputation="200"
+         Accomplishment="你協助生命之樹查瓦完成了「-否則-儀式」，永遠斬離了它的一道實體鐘音。"
+				 Hagiograph="減去之美！修剪師 =name= 將生命之樹剪向更具美感的形樣。"
+			   HagiographCategory="DoesSomethingRad"
+         Gospel="依生命之樹諸般意志而行，=name= 將一塊轉送石帶至查瓦樹幹之下發光的「柔域」。於彼處 =player.subjective= 行了一場祕儀，自此返回地面，永遠改變。">
+    <step Name="收回陶的鐘音" XP="2500">
+      <text>自陶於凱特爾之枝取回她的鐘音。</text>
+    </step>
+    <step Name="行至主根之底" XP="5000">
+      <text>順查瓦的主根而下，至其末梢，深入四十層。</text>
+    </step>
+    <step Name="使陶與其鐘音合而為一" XP="5000">
+      <text>令她的鐘音觸及主根，完成「-否則-儀式」。</text>
+    </step>
+		<step Name="返回凱特爾" XP="15000">
+			<text>返回凱特爾，與迪夫拉赫對話。</text>
+		</step>
+  </quest>
+
+	<quest Name="石巨人" Level="40" Accomplishment="" Achievement="ACH_GOLEM">
+		<step ID="Soup" Name="取得血色之液">
+			<text>將 20 喱原初湯液帶給帕克斯‧克朗格。</text>
+		</step>
+		<step ID="Body" Name="擇一身軀">
+			<text>提供一名等級 30 以上的隨從。</text>
+		</step>
+		<step ID="Catalyst" Name="擇一觸媒">
+			<text>提供 3 喱純液。</text>
+		</step>
+		<step ID="Atzmus" Name="擇一阿茨穆斯">
+			<text>提供一隻生物的肢體。</text>
+		</step>
+		<step ID="Armament" Name="擇一兵器">
+			<text>提供一件澤塔鉻武器。</text>
+		</step>
+		<step ID="Incantation" Name="擇一咒言">
+			<text>提供你編年史中的一則記述。</text>
+		</step>
+		<step ID="Hamsa" Name="擇一哈姆薩">
+			<text>提供一件重量 5 磅以下的物品。</text>
+		</step>
+		<step ID="Power" Name="取得一道升天能源">
+			<text>提供 3 喱中子流，或另尋他處能源。</text>
+		</step>
+	</quest>
+
+	<quest Name="我等乃星輿" Level="40" Achievement="ACH_STARFREIGHT" System="AscensionSystem">
+		<step ID="Barathrum" Name="準備升天">
+			<text>讓巴拉斯魯姆進入石巨人。</text>
+		</step>
+		<step ID="Ascend" Name="升天">
+			<text>啟動紡錘的升天裝置。</text>
+		</step>
+	</quest>
+
+  <quest Name="奪回" Level="40" System="ReclamationSystem" Achievement="ACH_RECLAMATION">
+    <!-- System Properties -->
+    <intproperty Name="MinorBattles" Value="2"/>
+    <intproperty Name="HealDelay" Value="2400"/>
+    <intproperty Name="ReinforcementDelay" Value="1200"/>
+    <intproperty Name="ReinforcementChance" Value="33"/>
+    <intproperty Name="ClusterChance" Value="50"/>
+    <intproperty Name="ClusterDistance" Value="4"/>
+    <intproperty Name="ClusterRadius" Value="4"/>
+    <intproperty Name="DisplaceBiotaChance" Value="25"/>
+    <intproperty Name="DisplaceFaunaChance" Value="25"/>
+    <intproperty Name="DisplaceFloraChance">
+      <value>85</value>
+      <value>75</value>
+    </intproperty>
+    <property Name="ArrivalTimer" Value="300-1500" />
+    <property Name="ArrivalSound" Value="grenade_heat,Sounds/Creatures/VO/sfx_creature_insect_generic_vo_idle" />
+    <property Name="NephalRetryZone" Value="JoppaWorld.53.4.1.0.10" />
+    <property Name="MessageLeaving">
+      離開戰場可能讓聖殿軍重整旗鼓，使巴拉斯魯姆派傷亡更慘重。確定離開？
+    </property>
+    <property Name="MessageArrival">
+      {{m|ULLLLLLLLLLLLQ！}}
+
+			拿非利人那撼動世界的悲鳴響起，你的肉身於電氣中震動！
+
+			它已降臨，{{R|=direction=}}。
+    </property>
+    <property Name="MessageArrivalSuper">
+      {{m|QQQYQQQYQQQYQQQYQQQ！}}
+
+      星暴噴流如灼熱緞帶傾瀉而下，你的軀體在那難以言喻的、宇宙初始之悲鳴中幾近湮滅！
+
+      =name= 自天而降，{{R|=direction=}}。
+    </property>
+    <property Name="FixedSpawnLocations">
+      <entry Key="JoppaWorld.53.4.1.0.10">Major</entry>
+      <entry Key="JoppaWorld.53.4.0.0.10">Ezra</entry>
+    </property>
+    <property Name="BattlePopulations">
+      <entry Key="Major">OmonporchBattle_Major</entry>
+      <entry Key="Minor">OmonporchBattle_Minor</entry>
+      <entry Key="Ezra">OmonporchBattle_Ezra</entry>
+    </property>
+    <property Name="ReinforcementPopulations">
+      <entry Key="Major">OmonporchBattle_Reinforcements_Major</entry>
+      <entry Key="Minor">OmonporchBattle_Reinforcements_Minor</entry>
+      <entry Key="Ezra">OmonporchBattle_Reinforcements_Ezra</entry>
+    </property>
+
+    <!-- Quest Steps -->
+    <step ID="Warleader1" Name="擊敗 =name=" Value="OmonporchBattle_Major_KnightCommander">
+      <text>剷除聖殿戰首對奧蒙波奇外圍的威脅。</text>
+    </step>
+    <step ID="Warleader2" Name="擊敗 =name=" Value="OmonporchBattle_Major_KnightCommander">
+      <text>剷除聖殿戰首對奧蒙波奇外圍的威脅。</text>
+    </step>
+    <step ID="Warleader3" Name="擊敗 =name=" Value="OmonporchBattle_Major_GrandNewfather">
+      <text>剷除聖殿戰首對奧蒙波奇外圍的威脅。</text>
+    </step>
+    <step ID="Warleader4" Name="擊敗 =name=" Value="OmonporchBattle_Major_TemplarMech">
+      <text>剷除聖殿戰首對奧蒙波奇外圍的威脅。</text>
+    </step>
+    <step ID="Nephal" Name="蹣跚之獸" Hidden="true">
+      <text>剷除 =name= 的威脅。</text>
+    </step>
+  </quest>
+</quests>

@@ -1,0 +1,8 @@
+{
+  "ID": "CoQZhTwFont",
+  "Title": "繁中字體支援（Caves of Qud 繁中補丁）",
+  "Author": "CoQ-ZhTwPatch",
+  "Version": "0.2.0",
+  "Description": "為 Caves of Qud 的 TextMeshPro 加入 Noto Sans TC 字體 fallback，讓繁體中文翻譯文本不再顯示為方塊。配合 F:\\CaveOfQudZHCN 主補丁使用。",
+  "Tags": ["Localization", "UI"]
+}

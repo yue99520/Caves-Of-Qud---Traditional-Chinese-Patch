@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<skills>
+
+  <skill Name="體術" Class="Acrobatics" Description="你精於體術。" Cost="75" Attribute="Strength" Snippet="體術" Tile="Abilities/sw_skill_acrobatics.png" Foreground="y" Detail="G">
+    <power Name="迅捷反射" Cost="0" Attribute="Agility" Minimum="17" Class="Acrobatics_SwiftReflexes" Snippet="迅捷反應" Description="閃避遠程攻擊時，閃避值（DV）獲得 +5 加成。" Tile="Abilities/sw_skill_swift_reflexes.png" Foreground="y" Detail="G"></power>
+    <power Name="矯健" Cost="100" Attribute="Agility" Minimum="17" Class="Acrobatics_Dodge" Snippet="矯健" Description="閃避值（DV）獲得 +2 加成。" Tile="Abilities/sw_skill_spry.png" Foreground="y" Detail="G"></power>
+    <power Name="跳躍" Cost="100" Attribute="Strength" Minimum="17" Class="Acrobatics_Jump" Snippet="跳躍" Description="跳躍至範圍 2 格內的空格。無法越過有生物的格子，除非你具備飛行等強化跳躍的能力。" Tile="Abilities/abil_jump.bmp" Foreground="y" Detail="G"></power>
+    <power Name="翻滾" Cost="150" Attribute="Agility" Minimum="23" Prereq="Tactics_Juke" Class="Acrobatics_Tumble" Snippet="翻滾" Description="閃避值（DV）獲得 +1 加成。此外，假動作（Juke）的冷卻縮短至 20。" Tile="Abilities/sw_skill_tumble.png" Foreground="y" Detail="G"></power>
+  </skill>
+
+  <skill Name="斧" Class="Axe" Description="你精於斧類武器。" Cost="50" Attribute="Strength" Snippet="斧" Tile="Abilities/sw_skill_axe.png" Foreground="y" Detail="R">
+    <power Name="斧術精通" Cost="0" Attribute="Strength" Minimum="0" Class="Axe_Expertise" Snippet="斧" Description="使用斧類武器時，命中加 +2。" Tile="Abilities/sw_skill_axe_proficiency.png" Foreground="y" Detail="R"></power>
+    <power Name="劈裂" Cost="150" Attribute="Strength" Minimum="19" Class="Axe_Cleave" Snippet="劈裂" Description="使用斧類擊中目標時，有 75% 機率劈裂其護甲，使其護甲值（AV）−1。此減益可疊加至力量修正值的一半（向上取整），致命一擊時 +1。" Tile="Abilities/sw_skill_cleave.png" Foreground="y" Detail="R"></power>
+    <power Name="衝鋒突擊" Cost="100" Attribute="Strength" Minimum="19" Class="Cudgel_ChargingStrike" Prereq="Axe_Cleave,Tactics_Charge" Snippet="衝鋒突擊" Description="持斧衝鋒命中後，若劈裂其護甲，目標額外獲得護甲值 −1。若你已習得「斷肢」，持斧衝鋒時的斷肢機率加倍。持短棍衝鋒命中時，自動使目標眩暈。" Tile="Abilities/sw_skill_axe_charging_strike.png" Foreground="y" Detail="R"></power>
+    <power Name="斷肢" Cost="150" Attribute="Strength" Minimum="21" Class="Axe_Dismember" Snippet="斷肢" Description="主動；冷卻 30。一次斧類攻擊。若命中且穿透，隨機切下目標一肢，並使其開始流血（每回合 1−2 傷害；強韌豁免，難度 35）。此外，斧類穿透攻擊有機率自動斷肢：單手斧 3%、雙手斧 6%。" Tile="Abilities/abil_dismember.bmp" Foreground="y" Detail="R"></power>
+    <power Name="鉤拉" Cost="150" Attribute="Strength" Minimum="23" Class="Axe_HookAndDrag" Snippet="鉤拉" Description="主動；冷卻 50。以斧頭尾端鉤住敵人肢體。若成功，移動時拖著敵人並對其進行一次免費攻擊。敵人有機會抵抗（力量豁免，難度 20 + 你的力量修正），且每回合開始時可掙脫（同豁免）。持續 9 回合，或直到你斷其肢為止。" Tile="Abilities/abil_hook_and_drag.bmp" Foreground="y" Detail="R"></power>
+    <power Name="斬首" Cost="150" Attribute="Strength" Minimum="25" Class="Axe_Decapitate" Prereq="Axe_Dismember" Snippet="斬首" Description="頭部加入可斷肢的部位列表。砍下單頭生物的唯一頭顱可立即將其殺死。多頭生物則陷入大量出血（每回合 2−3 傷害；強韌豁免，難度 35）。" Tile="Abilities/abil_decapitate_toggle_off.bmp" Foreground="y" Detail="R"></power>
+    <power Name="狂暴！" Cost="300" Attribute="Strength" Minimum="29" Class="Axe_Berserk" Prereq="Axe_Dismember" Snippet="進入狂暴" Description="主動；冷卻 100。
+你進入血戰狂熱，接下來 5 回合內使用斧類攻擊的斷肢機率為 100%。使用狂暴時「斷肢」必須處於可用狀態，使用後「斷肢」即進入冷卻。" Tile="Abilities/abil_berserk.bmp" Foreground="y" Detail="R"></power>
+  </skill>
+
+  <skill Name="弓與槍" Class="Rifles" Description="你精於弓與步槍。" Cost="100" Attribute="Agility" Snippet="弓與槍" Tile="Abilities/sw_skill_bow_and_rifle.png" Foreground="y" Detail="B">
+    <power Name="穩手" Cost="0" Attribute="Agility" Minimum="19" Class="Rifle_SteadyHands" Snippet="弓與槍" Description="計算弓與步槍的命中率時，敏捷視為高 4 點。" Tile="Abilities/sw_skill_steady_hands.png" Foreground="y" Detail="B"></power>
+    <power Name="瞄準" Cost="0" Attribute="Agility" Minimum="19" Class="Rifle_DrawABead" Snippet="瞄準" Description="花一回合瞄準目標並標記。對標記目標使用弓或步槍開火時，敏捷視為高 2 點。一次只能標記一個目標。失去視線時標記消失。" Tile="Abilities/abil_mark_target.bmp" Foreground="y" Detail="B"></power>
+    <power Name="壓制射擊" Cost="150" Attribute="Agility" Minimum="19" Class="Rifle_SuppressiveFire" Prereq="Rifle_DrawABead" Snippet="壓制射擊" Description="向標記目標開火。若命中且穿透，目標被壓制 3−5 回合無法移動，隨後標記消失。" Tile="Abilities/tile_supressive_fire.png" Foreground="y" Detail="B"></power>
+    <power Name="壓平射擊" Cost="200" Attribute="Agility" Minimum="25" Class="Rifle_FlatteningFire" Prereq="Rifle_DrawABead,Rifle_SuppressiveFire" Snippet="壓平射擊" Description="當目標四周有 6 格以上的堅固障礙時，「壓制射擊」升級為「壓平射擊」。額外擊倒目標並使其繳械。" Tile="Abilities/sw_skill_flattening_fire.png" Foreground="y" Detail="B"></power>
+    <power Name="傷敵射擊" Cost="150" Attribute="Agility" Minimum="19" Class="Rifle_WoundingFire" Prereq="Rifle_DrawABead" Snippet="傷敵射擊" Description="向標記目標開火。每次命中所造成的每次穿透都會讓目標每回合流血 1 點傷害（豁免：20 + 武器最大傷害）。隨後標記消失。" Tile="Abilities/sw_skill_wounding_fire.png" Foreground="y" Detail="B"></power>
+    <power Name="迷亂射擊" Cost="200" Attribute="Agility" Minimum="25" Class="Rifle_DisorientingFire" Snippet="迷亂射擊" Prereq="Rifle_DrawABead,Rifle_WoundingFire" Description="當目標看不見也聽不見任何派系盟友時，「傷敵射擊」升級為「迷亂射擊」。額外使目標的閃避值與心智抗性 −4。" Tile="Abilities/sw_skill_disorienting_fire.png" Foreground="y" Detail="B"></power>
+    <power Name="必中射擊" Cost="150" Attribute="Agility" Minimum="19" Class="Rifle_SureFire" Prereq="Rifle_DrawABead" Snippet="必中射擊" Description="向標記目標開火，無命中減益（武器自身命中率仍有效）。隨後標記消失。" Tile="Abilities/sw_skill_sure_fire.png" Foreground="y" Detail="B"></power>
+    <power Name="燈塔射擊" Cost="200" Attribute="Agility" Minimum="25" Class="Rifle_BeaconFire" Prereq="Rifle_DrawABead,Rifle_SureFire" Snippet="燈塔射擊" Description="當目標處於著火、發光或磷光狀態時，「必中射擊」升級為「燈塔射擊」。射擊視為致命一擊。" Tile="Abilities/sw_skill_beacon_fire.png" Foreground="y" Detail="B"></power>
+    <power Name="極限射擊" Cost="300" Attribute="Agility" Minimum="29" Class="Rifle_OneShot" Prereq="Rifle_DrawABead" Snippet="極限射擊" Description="冷卻 100。向標記目標開火。射擊融合你已習得的所有 Fire 系射擊效果。" Tile="Abilities/sw_skill_ultra_fire.png" Foreground="y" Detail="B"></power>
+  </skill>
+
+  <skill Name="烹飪與採集" Class="CookingAndGathering" Description="你精於烹飪料理與採集食材。" Cost="100" Attribute="Intelligence" Snippet="烹飪與採集" Tile="Abilities/sw_skill_cooking_and_gathering.png" Foreground="y" Detail="r">
+    <power Name="調膳" Cost="0" Attribute="Intelligence" Minimum="15" Class="CookingAndGathering_MealPreparation" Snippet="調膳" Description="於營火旁可依食譜烹飪、選擇至多兩種食材烹飪、保存新鮮食物。
+依食譜烹飪可獲得特殊狀態效果。以選定食材烹飪可獲得動態生成的狀態效果。
+保存後的食物可作為食材使用。" Tile="Abilities/sw_skill_meal_preperation.png" Foreground="y" Detail="r"></power>
+    <power Name="採摘" Cost="50" Attribute="Intelligence" Minimum="15" Class="CookingAndGathering_Harvestry" Snippet="採摘" Description="可從植物採集新鮮食材與其他可用部位。" Tile="Abilities/abil_harvest_toggle_off.bmp" Foreground="y" Detail="r"></power>
+    <power Name="屠宰" Cost="50" Attribute="Intelligence" Minimum="15" Class="CookingAndGathering_Butchery" Snippet="屠宰" Description="可從動物屍體取得新鮮食材與其他可用部位。" Tile="Abilities/abil_butcher_toggle_off.bmp" Foreground="y" Detail="r"></power>
+    <power Name="調味師" Cost="50" Attribute="Intelligence" Minimum="17" Class="CookingAndGathering_Spicer" Snippet="調味" Description="選擇烹飪食材時，可挑至多三種而非兩種。三種食材烹飪的料理可獲得更強狀態效果。" Tile="Abilities/sw_skill_spicer.png" Foreground="y" Detail="r"></power>
+    <power Name="碳化主廚" Cost="100" Attribute="Intelligence" Minimum="17" Class="CookingAndGathering_CarbideChef" Snippet="碳化主廚" Description="每升一級，以及探索新地圖時有 5% 機率，你獲得「靈感」狀態 2 天。靈感期間下次以食材烹飪時，可從三種動態生成的效果中擇一施加，並依此建立食譜。" Tile="Abilities/sw_skill_carbide_chef.png" Foreground="y" Detail="r"></power>
+  </skill>
+
+  <skill Name="短棍" Class="Cudgel" Description="你精於擊打與鈍擊類武器。" Cost="50" Attribute="Strength" Snippet="短棍" Tile="Abilities/sw_skill_cudgel.png" Foreground="y" Detail="g">
+    <power Name="短棍精通" Cost="0" Attribute="Strength" Minimum="0" Class="Cudgel_Expertise" Snippet="短棍" Description="使用短棍類武器時，命中加 +2。" Tile="Abilities/sw_skill_cudgel_proficiency.png" Foreground="y" Detail="g"></power>
+    <power Name="重擊" Cost="150" Attribute="Strength" Minimum="17" Class="Cudgel_Bludgeon" Snippet="重擊" Tile="Abilities/sw_skill_bludgeon.bmp" Foreground="y" Detail="g" Description="持短棍命中時有 50% 機率使目標眩暈（智力 −4、敏捷 −4、移動 −10）持續 3−4 回合。對已眩暈目標再次眩暈，改為使其昏迷 1 回合（無法行動且閃避值為 0）。"></power>
+    <power Name="衝鋒突擊" Cost="100" Attribute="Strength" Minimum="19" Class="Cudgel_ChargingStrike" Prereq="Cudgel_Bludgeon,Tactics_Charge" Snippet="衝鋒突擊" Description="持短棍衝鋒命中時自動使目標眩暈。持斧衝鋒命中且劈裂護甲時，目標護甲值額外 −1。若已習得「斷肢」，持斧衝鋒時的斷肢機率加倍。" Tile="Abilities/sw_skill_cudgel_charging_strike.png" Foreground="y" Detail="g"></power>
+    <power Name="昏擊" Cost="150" Attribute="Strength" Minimum="21" Class="Cudgel_Conk" Prereq="Cudgel_Bludgeon" Snippet="昏擊" Description="主動；冷卻 10。
+對相鄰目標以短棍進行近戰攻擊。命中時使其眩暈 3−4 回合。對已眩暈者眩暈使其昏迷。對已昏迷者昏擊使其陷入昏睡 30−40 回合（昏睡者受傷時甦醒並進入眩暈狀態）。" Tile="Abilities/abil_conk.bmp" Foreground="y" Detail="g"></power>
+    <power Name="迴擺" Cost="100" Attribute="Strength" Minimum="23" Class="Cudgel_Backswing" Snippet="迴擺" Description="主手以短棍攻擊時，有 25% 機率使用同手做出一次額外免費攻擊。" Tile="Abilities/sw_skill_backswing.png" Foreground="y" Detail="g"></power>
+    <power Name="猛摜" Cost="150" Attribute="Strength" Minimum="25" Class="Cudgel_Slam" Snippet="猛摜" Description="主動；冷卻 50。對相鄰目標以短棍攻擊，穿透擲骰 +1。命中時將目標撞退至多 3 格，並可推開其他生物或穿過護甲值小於力量修正 5 倍的牆。被推的目標昏迷 1 回合，每多推一格則多 1 回合。被撞穿牆或撞壁的目標每堵牆額外受武器傷害。巨大目標不會被推但仍昏迷 1 回合。摧毀護甲值小於力量修正 5 倍的牆或門。" Tile="Abilities/abil_slam.bmp" Foreground="y" Detail="g"></power>
+    <power Name="摧毀" Cost="300" Attribute="Strength" Minimum="29" Class="Cudgel_SmashUp" Prereq="Cudgel_Slam" Snippet="摧毀" Description="主動；冷卻 100。
+接下來 5 回合短棍攻擊的眩暈機率為 100%，且「猛摜」無冷卻。使用「摧毀」時「猛摜」必須處於可用狀態，使用後「猛摜」進入冷卻。" Tile="Abilities/abil_demolish.bmp" Foreground="y" Detail="g"></power>
+  </skill>
+
+  <skill Name="習俗與傳說" Class="Customs" Description="你熟悉庫德的習俗與傳說。" Cost="150" Attribute="Intelligence" Snippet="習俗與傳說" Tile="Abilities/sw_skill_customs_and_folklore.png" Foreground="y" Detail="B">
+    <power Name="得體" Cost="0" Attribute="Intelligence" Minimum="19" Class="Customs_Tactful" Snippet="得體" Description="與某新生物開始水盟時，獲得 25 點額外聲望。若你在已交涉後購買此能力，下次與其交涉時獲得 25 點額外聲望。" Tile="Abilities/sw_skill_tactful.png" Foreground="y" Detail="B"></power>
+    <power Name="拾遺" Cost="150" Attribute="Intelligence" Minimum="21" Class="Customs_TrashDivining" Snippet="拾遺" Description="翻找垃圾時有 5% 機率拼湊出線索並習得一則隨機秘密。" Tile="Abilities/abil_trash_toggle_off.bmp" Foreground="y" Detail="B"></power>
+  </skill>
+
+  <skill Name="單兵刃戰"
+          Cost="100"
+          Attribute="Agility|Strength"
+          Class="SingleWeaponFighting"
+          Snippet="單兵刃戰"
+          Description="放棄副手攻擊，換取對單一武器的精通。"
+          Tile="Abilities/sw_skill_single_weapon_fighting.png" Foreground="y" Detail="W">
+    <power Name="把握攻擊"
+            Cost="0"
+            Attribute="Agility|Strength"
+            Minimum="17|17"
+            Class="SingleWeaponFighting_OpportuneAttacks"
+            Snippet="把握攻擊"
+            Description="單兵刃戰時，以近戰武器擊出致命一擊時，至多兩項隨機武器或盾牌技能立即重置冷卻。"
+           Tile="Abilities/sw_skill_opportune_attacks.png"  Foreground="y" Detail="W"/>
+    <power Name="武器精通"
+            Cost="150"
+            Attribute="Agility|Strength"
+            Minimum="21|21"
+            Class="SingleWeaponFighting_WeaponExpertise"
+            Snippet="單兵刃精通"
+            Description="單兵刃戰時，每次近戰攻擊有 50% 機率立即免費再攻擊一次。"
+           Tile="Abilities/sw_skill_weapon_expertise.png"  Foreground="y" Detail="W"/>
+    <power Name="穿透打擊"
+            Cost="200"
+            Attribute="Agility|Strength"
+            Minimum="23|23"
+            Class="SingleWeaponFighting_PenetratingStrikes"
+            Snippet="穿透打擊"
+            Description="單兵刃戰時，近戰攻擊永遠額外多穿透一次。"
+            Tile="Abilities/sw_skill_penetrating_strikes.png"  Foreground="y" Detail="W"/>
+    <power Name="武器宗師"
+            Cost="300"
+            Attribute="Agility|Strength"
+            Minimum="29|29"
+            Class="SingleWeaponFighting_WeaponMastery"
+            Prereq="SingleWeaponFighting_WeaponExpertise"
+            Snippet="單兵刃宗師"
+            Description="單兵刃戰時，每次近戰攻擊立即免費再攻擊一次。"
+            Tile="Abilities/sw_skill_weapon_mastery.png"  Foreground="y" Detail="W"/>
+  </skill>
+
+  <skill Name="多兵刃戰" Class="Multiweapon_Fighting" Description="你精於多兵刃戰。副手武器命中率提升。" Cost="150" Attribute="Agility" Snippet="雙持" Tile="Abilities/sw_skill_multiweapon_fighting.png"  Foreground="y" Detail="M">
+    <power Name="連襲"
+            Cost="0"
+            Attribute="Agility|Strength"
+            Minimum="17|17"
+            Class="Multiweapon_Flurry"
+            Snippet="連襲"
+            Description="主動；冷卻 60。每個持武器的肢體（包含突變或科技額外提供的）都進行一次攻擊。"
+            Tile="Abilities/abil_flurry.bmp" Foreground="y" Detail="M"/>
+    <power Name="多兵刃精通"
+            Cost="0"
+            Attribute="Agility|Strength"
+            Minimum="17|17"
+            Class="Multiweapon_Proficiency"
+            Snippet="副手攻擊"
+            Description="每把副手武器的命中機率提升 20%。"
+            Tile="Abilities/sw_skill_multiweapon_proficiency.png" Foreground="y" Detail="M"/>
+    <power Name="多兵刃熟練"
+            Prereq="Multiweapon_Proficiency"
+            Cost="150"
+            Attribute="Agility|Strength"
+            Minimum="23|23"
+            Class="Multiweapon_Expertise"
+            Snippet="兩手皆能"
+            Description="每把副手武器的命中機率提升 35%。"
+            Tile="Abilities/sw_skill_multiweapon_expertise.png" Foreground="y" Detail="M"/>
+    <power Name="多兵刃宗師"
+            Prereq="Multiweapon_Expertise"
+            Cost="200"
+            Attribute="Agility|Strength"
+            Minimum="27|27"
+            Class="Multiweapon_Mastery"
+            Snippet="多兵刃戰"
+            Description="每把副手武器的命中機率提升 50%。"
+            Tile="Abilities/sw_skill_multiweapon_mastery.png" Foreground="y" Detail="M"/>
+  </skill>
+
+  <skill Name="耐力" Class="Endurance" Description="你善於忍耐惡劣環境與境遇。" Cost="100" Attribute="Toughness" Snippet="耐力" Tile="Abilities/sw_skill_endurance.png" Foreground="y" Detail="w">
+    <power Name="抖擻" Cost="0" Attribute="Toughness" Minimum="0" Class="Endurance_ShakeItOff" Snippet="抖擻" Description="眩暈或昏迷狀態下每回合有（強韌−10）% 機率擺脫。中毒傷害減少 25%。" Tile="Abilities/sw_skill_shake_it_off.png" Foreground="y" Detail="w"></power>
+    <power Name="泳術" Cost="100" Attribute="Toughness" Minimum="15" Class="Endurance_Swimming" Snippet="泳術" Description="游泳時的移動速度減益（通常 50 點）降低 25 點。" Tile="Abilities/sw_skill_swimming.png" Foreground="y" Detail="w"></power>
+    <power Name="抗毒" Cost="100" Attribute="Toughness" Minimum="19" Class="Endurance_PoisonTolerance" Snippet="抗毒" Description="中毒傷害減少 25%。" Tile="Abilities/sw_skill_poison_tolerance.png" Foreground="y" Detail="w"></power>
+    <power Name="風霜" Cost="200" Attribute="Toughness" Minimum="21" Class="Endurance_Weathered" Snippet="風霜" Description="冷熱效果造成的傷害減少 15%；改變體溫的效果嚴重度降低 15%。" Tile="Abilities/sw_skill_weathered.png" Foreground="y" Detail="w"></power>
+    <power Name="榨汁工" Cost="150" Attribute="Toughness" Minimum="23" Class="Endurance_Juicer" Snippet="榨汁" Description="可額外多飲一瓶藥劑而不與已飲下的藥劑產生不良反應。" Tile="Abilities/sw_skill_juicer.png" Foreground="y" Detail="w"></power>
+    <power Name="老繭" Cost="200" Attribute="Toughness" Minimum="23" Class="Endurance_Calloused" Snippet="老繭" Description="天生護甲值提升至 1。" Tile="Abilities/sw_skill_calloused.png" Foreground="y" Detail="w"></power>
+    <power Name="長行者" Cost="250" Attribute="Toughness" Minimum="25" Class="Endurance_Longstrider" Snippet="長行" Description="可多衝刺 10 回合。" Tile="Abilities/sw_skill_longstrider.png" Foreground="y" Detail="w"></power>
+  </skill>
+
+  <skill Name="醫術" Class="Physic" Description="你精於療治之術。" Cost="50" Attribute="Intelligence" Snippet="醫術" Tile="Abilities/sw_skill_physic.png" Foreground="y" Detail="R">
+    <power Name="止血" Cost="0" Attribute="Intelligence" Minimum="0" Class="Physic_StaunchWounds" Snippet="止血" Description="你使用的繃帶在止血方面遠更有效。" Tile="Abilities/sw_skill_staunch_wounds.png" Foreground="y" Detail="R"></power>
+    <power Name="療劑" Cost="100" Attribute="Intelligence" Minimum="21" Class="Physic_Nostrums" Snippet="調製療劑" Description="於營火旁可為自己與同伴治療流血、中毒、生病與染病初期。" Tile="Abilities/sw_skill_nostrums.png" Foreground="y" Detail="R"></power>
+    <power Name="斷肢手術" Cost="50" Attribute="Intelligence" Minimum="23" Class="Physic_AmputateLimb" Snippet="斷肢手術" Description="可主動切除自身或受感染同伴的肢體。" Tile="Abilities/abil_amputate_limb.bmp" Foreground="y" Detail="R"></power>
+    <power Name="藥劑師" Cost="100" Attribute="Intelligence" Minimum="25" Class="Physic_Apothecary" Snippet="施治" Description="你施加的療癒藥劑多持續一回合。" Tile="Abilities/sw_skill_apothecary.png" Foreground="y" Detail="R"></power>
+  </skill>
+
+  <skill Name="重兵器" Class="HeavyWeapons" Description="你精於重型武器。" Cost="100" Attribute="Strength" Snippet="重兵器" Tile="Abilities/sw_skill_heavy_weapon.png" Foreground="y" Detail="C">
+    <power Name="壯肩" Cost="0" Attribute="Strength" Minimum="19" Class="HeavyWeapons_StrappingShoulders" Snippet="壯肩" Description="你能更有效地承載武器。重型武器在你的負重中以一半重量計算。" Tile="Abilities/sw_skill_strapping_shoulders.png" Foreground="y" Detail="C"></power>
+    <power Name="坦克" Cost="150" Attribute="Strength" Minimum="23" Class="HeavyWeapons_Tank" Snippet="坦克" Description="持重型武器時，移動無減益。" Tile="Abilities/sw_skill_tank.png" Foreground="y" Detail="C"></power>
+    <power Name="掃射" Cost="200" Attribute="Strength" Minimum="27" Class="HeavyWeapons_Sweep" Snippet="來回掃射" Description="以重型武器發射 5 發子彈，掃過 90 度錐形範圍。每發射前會自動裝填。" Tile="Abilities/abil_sweep.bmp" Foreground="y" Detail="C"></power>
+  </skill>
+
+  <skill Name="長刃" Class="LongBlades" Description="你精於長刺與長劈刃。" Cost="100" Attribute="Agility" Snippet="長刃" Tile="Abilities/sw_skill_long_blade.png" Foreground="y" Detail="Y">
+    <power Name="長刃精通" Cost="0" Attribute="Strength" Minimum="0" Class="LongBladesProficiency" Snippet="長刃" Description="你獲得兩種架式。
+攻勢架式：主手持長刃時，長刃與短刃攻擊穿透 +1，但命中 −2。
+守勢架式：主手持長刃時，閃避值 +2。" Tile="Abilities/sw_skill_long_blade_proficiency.png" Foreground="y" Detail="Y"></power>
+    <power Name="刺擊" Cost="200" Attribute="Agility" Minimum="17" Class="LongBladesLunge" Snippet="刺擊" Description="主動；冷卻 15。
+攻勢架式：穿過空格刺向敵人，攻擊穿透 +2。必須穿過空格。
+守勢架式：攻擊敵人後刺退 2 格。
+決鬥架式：攻擊敵人，穿透 +1。攻擊保證至少命中與穿透各一次。" Tile="Abilities/abil_lunge.bmp" Foreground="y" Detail="Y"></power>
+    <power Name="橫掃" Cost="200" Attribute="Strength" Minimum="17" Class="LongBladesSwipe" Snippet="橫掃" Description="主動；冷卻 15。
+攻勢架式：對所有相鄰敵人發動攻擊。
+守勢架式：將相鄰生物推退 1 格並嘗試使其絆倒（力量／敏捷豁免，難度 30）。
+決鬥架式：攻擊敵人並嘗試使其繳械（力量豁免，難度 25 + 你的敏捷修正）。攻擊保證至少命中與穿透各一次。" Tile="Abilities/abil_swipe.bmp" Foreground="y" Detail="Y"></power>
+    <power Name="決鬥架式" Cost="200" Attribute="Intelligence" Minimum="17" Class="LongBladesDuelingStance" Snippet="決鬥架式" Description="獲得決鬥架式。主手持長刃時，長刃與短刃命中 +2。" Tile="Abilities/abil_dueling_stance_toggle_off.bmp" Foreground="y" Detail="Y"></power>
+    <power Name="精進攻勢架式" Cost="100" Attribute="Strength" Minimum="23" Class="LongBladesImprovedAggressiveStance" Snippet="精進攻勢架式" Description="攻勢架式穿透加成提升至 +2，但命中減益增至 −3。" Tile="Abilities/sw_skill_improved_aggressive_stance.png" Foreground="y" Detail="Y"></power>
+    <power Name="精進守勢架式" Cost="100" Attribute="Agility" Minimum="23" Class="LongBladesImprovedDefensiveStance" Snippet="精進守勢架式" Description="守勢架式閃避加成提升至 +3。" Tile="Abilities/sw_skill_improved_defensive_stance.png" Foreground="y" Detail="Y"></power>
+    <power Name="精進決鬥架式" Cost="100" Attribute="Intelligence" Minimum="21" Class="LongBladesImprovedDuelistStance" Prereq="LongBladesDuelingStance" Snippet="精進決鬥架式" Description="決鬥架式命中加成提升至 +3。" Tile="Abilities/sw_skill_improved_dueling_stance.png" Foreground="y" Detail="Y"></power>
+    <power Name="準備就緒！" Cost="300" Attribute="Strength,Agility|Agility,Strength" Minimum="29,23|29,23" Class="LongBladesDeathblow" Snippet="高呼「準備就緒！」" Description="主動；冷卻 100。接下來 10 回合內，「刺擊」與「橫掃」無冷卻。" Tile="Abilities/abil_engarde.bmp" Foreground="y" Detail="Y"></power>
+  </skill>
+
+  <skill Name="說服" Class="Persuasion" Description="你善於說服他人。" Cost="100" Attribute="Ego" Snippet="說服" Tile="Abilities/sw_skill_persuasion.png" Foreground="y" Detail="m">
+    <power Name="威脅凝視" Cost="0" Attribute="Ego" Minimum="17" Class="Persuasion_MenacingStare" Snippet="威脅凝視" Description="凝視附近敵人並使其驚恐逃竄。" Tile="Abilities/abil_menacing_stare.bmp" Foreground="y" Detail="m"></power>
+    <power Name="恫嚇" Cost="200" Attribute="Ego" Minimum="17" Class="Persuasion_Intimidate" Snippet="恫嚇" Description="冷卻 50。嘗試恐嚇相鄰的敵對生物（1d8 + ［自我修正］穿透擲骰對抗心智抗性）。成功則使其畏懼並逃離你 6d4 回合。" Tile="Abilities/abil_intimidate.bmp" Foreground="y" Detail="m"></power>
+    <power Name="斥責" Cost="150" Attribute="Ego" Minimum="19" Class="Persuasion_Berate" Snippet="斥責" Description="冷卻 50。羞辱附近生物 6d6 回合，使其閃避值、命中、自我、意志均 −4，敏捷度 −10%。" Tile="Abilities/abil_berate.bmp" Foreground="y" Detail="m"></power>
+    <power Name="油嘴滑舌" Cost="150" Attribute="Ego" Minimum="19" Class="Persuasion_SnakeOiler" Snippet="油嘴" Description="議價時，你的自我視為高 4 點。" Tile="Abilities/sw_skill_snake_oiler.png" Foreground="y" Detail="m"></power>
+    <power Name="勸誘" Cost="300" Attribute="Ego" Minimum="23" Class="Persuasion_Proselytize" Snippet="勸誘" Description="說服一個有智慧的生物加入你。" Tile="Abilities/abil_proselytize.bmp" Foreground="y" Detail="m"></power>
+    <power Name="鼓舞氣度" Cost="250" Attribute="Ego" Minimum="25" Class="Persuasion_InspiringPresence" Snippet="鼓舞" Description="你的言辭振奮同伴。" Tile="Abilities/sw_skill_inspiring_presence.png" Foreground="y" Detail="m"></power>
+  </skill>
+
+  <skill Name="手槍" Class="Pistol" Description="你精於各類手槍。" Cost="100" Attribute="Agility" Snippet="手槍" Tile="Abilities/sw_skill_pistol.png" Foreground="y" Detail="c">
+    <power Name="穩手" Cost="0" Attribute="Agility" Minimum="0" Class="Pistol_SteadyHands" Snippet="手槍" Description="計算手槍命中率時，敏捷視為高 4 點。" Tile="Abilities/sw_skill_steady_hand.png" Foreground="y" Detail="c"></power>
+    <power Name="雙槍" Cost="150" Attribute="Agility" Minimum="17" Class="Pistol_Akimbo" Snippet="雙槍" Description="持多把槍時進行遠程攻擊，每把槍各打出一發。" Tile="Abilities/abil_akimbo_toggle_off.bmp" Foreground="y" Detail="c"></power>
+    <power Name="覓弱點" Cost="150" Attribute="Agility" Minimum="19" Class="Pistol_WeakSpotter" Snippet="覓弱點" Description="手槍致命一擊機率提升 5%（標準為 5%）。" Tile="Abilities/sw_skill_weak_spotter.png" Foreground="y" Detail="c"></power>
+    <power Name="邊跑邊射" Cost="50" Attribute="Agility" Minimum="21" Class="Pistol_SlingAndRun" Snippet="邊跑邊射" Description="跑步時開手槍無命中減益。" Tile="Abilities/sw_skill_sling_and_run.png" Foreground="y" Detail="c"></power>
+    <power Name="繳械射擊" Cost="100" Attribute="Agility" Minimum="23" Class="Pistol_DisarmingShot" Snippet="繳械射擊" Description="手槍命中時，有依敏捷而定的機率使敵人繳械。" Tile="Abilities/sw_skill_disarming_shot.png" Foreground="y" Detail="c"></power>
+    <power Name="致命一擊" Cost="200" Attribute="Agility" Minimum="25" Class="Pistol_DeadShot" Snippet="致命瞄準" Description="手槍致命一擊更為致命。" Tile="Abilities/sw_skill_dead_shot.png" Foreground="y" Detail="c"></power>
+    <power Name="清空彈匣" Cost="300" Attribute="Agility" Minimum="27" Class="Pistol_EmptyTheClips" Snippet="清空彈匣" Description="冷卻 200。20 回合內，手槍開火只需半回合而非整回合。" Tile="Abilities/abil_empty_the_clips.bmp" Foreground="y" Detail="c"></power>
+    <power Name="鏽地最快槍手" Cost="400" Attribute="Agility" Minimum="29" Class="Pistol_FastestGun" Snippet="閃電出槍" Description="手槍開火行動代價降低 25%。" Tile="Abilities/sw_skill_fastest_gun_in_the_rust.png" Foreground="y" Detail="c"></power>
+  </skill>
+
+  <skill Name="自律" Class="Discipline" Description="你善於自我約束。" Cost="150" Attribute="Willpower" Snippet="自律" Tile="Abilities/sw_skill_self_discipline.png" Foreground="y" Detail="g">
+    <power Name="冥想" Cost="0" Attribute="Willpower" Minimum="0" Class="Discipline_Meditate" Snippet="冥想" Description="冥想期間恢復速率為三倍，負面狀態效果消退速率為三倍。冥想時唯一能做的動作是「等待」。若一回合內所受傷害超過（意志×3）−60，冥想中止。連續休息 10 回合以上會自動進入冥想。" Tile="Abilities/abil_meditate.bmp" Foreground="y" Detail="g"></power>
+    <power Name="禁食之道" Cost="50" Attribute="Willpower" Minimum="17" Class="Discipline_FastingWay" Snippet="禁食" Description="飢餓與口渴速率減半。
+餐食代謝效果持續時間加倍。" Tile="Abilities/sw_skill_fasting_way.png" Foreground="y" Detail="g"></power>
+    <power Name="鋼鐵心智" Cost="100" Attribute="Willpower" Minimum="21" Class="Discipline_IronMind" Snippet="鋼鐵心智" Description="迷亂狀態下每回合有（意志−10）% 機率擺脫。" Tile="Abilities/sw_skill_iron_mind.png" Foreground="y" Detail="g"></power>
+    <power Name="獅膽" Cost="100" Attribute="Willpower" Minimum="21" Class="Discipline_Lionheart" Snippet="獅膽" Description="畏懼狀態下每回合有（意志−10）% 機率擺脫。" Tile="Abilities/sw_skill_lionheart.png" Foreground="y" Detail="g"></power>
+    <power Name="意動" Cost="150" Attribute="Willpower" Minimum="23" Class="Discipline_Conatus" Snippet="意動" Description="可多衝刺 10 回合。" Tile="Abilities/sw_skill_conatus.png" Foreground="y" Detail="g"></power>
+    <power Name="心勝於身" Cost="150" Attribute="Willpower" Minimum="29" Class="Discipline_MindOverBody" Snippet="以心勝身" Description="飢餓與口渴速率為六分之一。
+餐食代謝效果持續時間延長為六倍。
+進入飢餓狀態無減益。" Tile="Abilities/sw_skill_mind_over_body.png" Foreground="y" Detail="g"></power>
+  </skill>
+
+  <skill Name="盾" Class="Shield" Description="你精於使用盾牌。" Cost="100" Attribute="Strength" Snippet="盾" Tile="Abilities/sw_skill_shield.png" Foreground="y" Detail="b">
+    <power Name="格擋" Cost="0" Attribute="Strength" Minimum="0" Class="Shield_Block" Snippet="格擋" Description="持盾時每回合有 50% 機率格擋一次近戰攻擊。格擋時，攻擊計算的護甲值會加上盾的護甲加成。多盾時每盾每回合各一次格擋上限，且同一次攻擊只能用最佳可用盾嘗試格擋一次。" Tile="Abilities/sw_skill_block.png" Foreground="y" Detail="b"></power>
+    <power Name="盾擊" Cost="100" Attribute="Strength" Minimum="17" Class="Shield_Slam" Snippet="盾擊" Description="主動；冷卻 40。嘗試擊倒敵人並造成（力量修正）d2 + 盾護甲加成的傷害。敵人有機會抵抗（力量豁免，難度 20 + 你的力量修正）。持盾衝鋒命中時，獲得一次免費盾擊。" Tile="Abilities/abil_shield_slam.bmp" Foreground="y" Detail="b"></power>
+    <power Name="敏捷格擋" Cost="200" Attribute="Agility" Minimum="19" Class="Shield_DeftBlocking" Snippet="敏捷格擋" Description="盾牌格擋機率提升至 75%。" Tile="Abilities/sw_skill_deft_blocking.png" Foreground="y" Detail="b"></power>
+    <power Name="迅捷格擋" Cost="200" Attribute="Agility" Minimum="19" Class="Shield_SwiftBlocking" Snippet="迅捷格擋" Description="每盾每回合可額外多格擋一次攻擊。" Tile="Abilities/sw_skill_swift_blocking.png" Foreground="y" Detail="b"></power>
+    <power Name="震盪格擋" Cost="200" Attribute="Strength" Minimum="21" Class="Shield_StaggeringBlock" Snippet="震盪格擋" Description="格擋敵人攻擊時，有（力量×2−35）% 機率使對手昏迷 1d2 回合。" Tile="Abilities/sw_skill_staggering_block.png" Foreground="y" Detail="b"></power>
+    <power Name="盾牆" Cost="200" Attribute="Willpower" Minimum="25" Class="Shield_ShieldWall" Snippet="以盾築牆" Description="接下來 3 回合自動格擋所有近戰攻擊（無法用小盾使用）。" Tile="Abilities/abil_shield_wall.bmp" Foreground="y" Detail="b"></power>
+  </skill>
+
+  <skill Name="短刃" Class="ShortBlades" Description="你精於小型單手刀刃。" Cost="50" Attribute="Agility" Snippet="短刃" Tile="Abilities/sw_skill_short_blade.png" Foreground="y" Detail="m">
+    <power Name="短刃熟練" Cost="0" Attribute="Agility" Minimum="0" Class="ShortBlades_Expertise" Snippet="短刃" Description="短刃命中 +1。主手以短刃攻擊的行動代價降低 25%。" Tile="Abilities/sw_skill_short_blade_expertise.png" Foreground="y" Detail="m"></power>
+    <power Name="放血" Cost="150" Attribute="Agility" Minimum="17" Class="ShortBlades_Bloodletter" Snippet="放血" Description="短刃穿透攻擊有 75% 機率使敵人流血（每回合 0−1 傷害；強韌豁免，難度 20 + 你的敏捷修正）。每回合可豁免止血，難度每回合 −1。此效果可疊加 1 + 敏捷修正 次。" Tile="Abilities/sw_skill_bloodletter.png" Foreground="y" Detail="m"></power>
+    <power Name="戳刺" Cost="100" Attribute="Agility" Minimum="17" Class="ShortBlades_Jab" Snippet="戳刺" Description="副手短刃攻擊後立即用同把武器再攻擊一次。連襲攻擊不觸發此效果。" Tile="Abilities/sw_skill_jab.png" Foreground="y" Detail="m"></power>
+    <power Name="瘸行" Cost="150" Attribute="Agility" Minimum="21" Class="ShortBlades_Hobble" Snippet="瘸行" Description="主手短刃攻擊敵人，尋其護甲弱點。命中時恰好穿透一次並使其瘸行（移動速度 −50%，持續 16−20 回合）。" Tile="Abilities/abil_hobble.bmp" Foreground="y" Detail="m"></power>
+    <power Name="刺圈" Prereq="Tactics_Juke" Cost="100" Attribute="Agility" Minimum="23" Class="ShortBlades_PointedCircle" Snippet="刺圈" Description="主手持短刃對敵人使用假動作時，獲得一次免費攻擊。若已習得「放血」，此攻擊使其流血機率為 100%。" Tile="Abilities/sw_skill_pointed_circle.png" Foreground="y" Detail="m"></power>
+    <power Name="反擊" Cost="250" Attribute="Agility" Minimum="25" Class="ShortBlades_Rejoinder" Snippet="反擊" Description="每回合一次，當敵人近戰未命中你時，有 40% 機率以你持有的短刃進行一次免費攻擊。" Tile="Abilities/abil_rejoinder_toggle_off.bmp" Foreground="y" Detail="m"></power>
+    <power Name="捅擊" Cost="250" Attribute="Agility" Minimum="27" Class="ShortBlades_Shank" Snippet="捅擊" Description="主動；冷卻 10（主手）或 20（副手）。以主手（優先）或副手的短刃進行近戰攻擊。命中時，每項敵人身上的負面狀態效果使穿透擲骰 +2。" Tile="Abilities/abil_shank.bmp" Foreground="y" Detail="m"></power>
+  </skill>
+
+  <skill Name="戰術" Class="Tactics" Description="你熟悉基本戰鬥戰術。" Cost="50" Attribute="Agility" Snippet="戰術" Tile="Abilities/sw_skill_tactics.png" Foreground="y" Detail="B">
+    <power Name="跨越" Cost="0" Attribute="Agility" Minimum="0" Class="Tactics_Hurdle" Snippet="跨越" Description="衝刺時閃避值無減益，且可在不中斷衝刺的情況下跳躍。" Tile="Abilities/sw_skill_hurdle.png" Foreground="y" Detail="B"></power>
+    <power Name="精準投擲" Cost="50" Attribute="Agility" Minimum="10" Class="Tactics_Throwing" Snippet="投擲" Description="投擲距離 +3；對於投擲範圍內的目標，投擲偏差減半。" Tile="Abilities/sw_skill_deft_throwing.png" Foreground="y" Detail="B"></power>
+    <power Name="衝鋒" Cost="150" Attribute="Strength" Minimum="17" Class="Tactics_Charge" Snippet="衝鋒" Description="向前衝刺 2 至 3 格並進行一次近戰攻擊，穿透擲骰 +1。" Tile="Abilities/abil_charge.bmp" Foreground="y" Detail="B"></power>
+    <power Name="後座" Cost="50" Attribute="Strength" Minimum="19" Class="Tactics_Kickback" Snippet="後座" Description="對近戰範圍內的目標發射遠程武器時，嘗試將其踢退。" Tile="Abilities/sw_skill_kickback.png" Foreground="y" Detail="B"></power>
+    <power Name="假動作" Cost="200" Attribute="Agility" Minimum="21" Class="Tactics_Juke" Snippet="假動作" Description="主動；冷卻 40。免費移動一格。可與相鄰敵對目標互換位置。" Tile="Abilities/abil_juke.bmp" Foreground="y" Detail="B"></power>
+  </skill>
+
+  <skill Name="修補" Class="Tinkering" Description="你精於檢視、製造、修復與改造遺物。" Cost="100" Attribute="Intelligence" Snippet="修補" Tile="Abilities/sw_skill_tinkering.png" Foreground="y" Detail="c">
+    <power Name="器具檢視" Cost="0" Attribute="Intelligence" Minimum="15" Class="Tinkering_GadgetInspector" Snippet="檢視器具" Description="你檢視遺物的成功率大幅提升，並可佈線。" Tile="Abilities/sw_skill_gadget_inspector.png" Foreground="y" Detail="c"></power>
+    <power Name="拆解" Cost="100" Attribute="Intelligence" Minimum="15" Class="Tinkering_Disassemble" Snippet="拆解" Description="你可將廢料與遺物拆解為位元（Bits）。每次拆解可獲得設計圖中最重要的位元，並有 50% 機率獲得每項剩餘位元。" Tile="Abilities/sw_skill_disassemble.png" Foreground="y" Detail="c"></power>
+    <power Name="逆向工程" Cost="100" Prereq="Tinkering_Disassemble" Attribute="Intelligence" Minimum="25" Class="Tinkering_ReverseEngineer" Snippet="逆向工程" Description="拆解物品時有 25% 機率學會該物品的製造方式。若該物品有改造，每項改造另有 15% 機率學會。" Tile="Abilities/sw_skill_reverse_engineer.png" Foreground="y" Detail="c"></power>
+    <power Name="拾荒" Cost="100" Attribute="Intelligence" Minimum="15" Class="Tinkering_Scavenger" Snippet="拾荒" Description="踏過垃圾時，你會仔細翻找並偶爾發現廢料。此外，從擊毀的機器人身上獲得額外廢料。" Tile="Abilities/sw_skill_scavenger.png" Foreground="y" Detail="c"></power>
+    <power Name="修復" Cost="100" Attribute="Intelligence" Minimum="17" Class="Tinkering_Repair" Snippet="修復" Description="可使用位元修復損壞物品。" Tile="Items/sw_toolbox_large.bmp" Foreground="y" Detail="c"></power>
+    <power Name="部署砲塔" Cost="100" Attribute="Intelligence" Minimum="17" Class="Tinkering_DeployTurret" Snippet="部署砲塔" Description="可將遠程武器部署為固定砲塔。" Tile="Abilities/abil_deploy_turret.bmp" Foreground="y" Detail="c"></power>
+    <power Name="埋雷／設炸彈" Cost="50" Attribute="Intelligence" Minimum="17" Class="Tinkering_LayMine" Snippet="埋雷與設炸彈" Description="可將手榴彈當地雷埋設或當作炸彈設置。" Tile="Abilities/abil_lay_mine.bmp" Foreground="y" Detail="c"></power>
+    <power Name="修補匠 I" Cost="100" Attribute="Intelligence" Minimum="19" Class="Tinkering_Tinker1" Snippet="修補" Description="可依低階設計圖製造物品，並免費獲得 1 張設計圖。可為能量電池與電容充電。" Tile="Abilities/sw_skill_tinker_1.png" Foreground="y" Detail="c"></power>
+    <power Name="修補匠 II" Cost="200" Prereq="Tinkering_Tinker1" Attribute="Intelligence" Minimum="23" Class="Tinkering_Tinker2" Snippet="進階修補" Description="可依中階設計圖製造物品，並免費獲得 1 張設計圖。" Tile="Abilities/sw_skill_tinker_2.png" Foreground="y" Detail="c"></power>
+    <power Name="修補匠 III" Cost="300" Prereq="Tinkering_Tinker2" Attribute="Intelligence" Minimum="29" Class="Tinkering_Tinker3" Snippet="精湛修補" Description="可依高階設計圖製造物品，並免費獲得 1 張設計圖。" Tile="Abilities/sw_skill_tinker_3.png" Foreground="y" Detail="c"></power>
+  </skill>
+
+  <skill Name="求生" Class="Survival" Description="你精於荒野求生。" Cost="100" Attribute="Intelligence" Snippet="求生" Tile="Abilities/sw_skill_wayfaring.png" Foreground="y" Detail="w">
+    <power Name="紮營" Cost="0" Attribute="Intelligence" Minimum="15" Class="Survival_Camp" Snippet="紮營" Description="生起營火以烹飪料理與保存食物。" Tile="Items/sw_campfire.bmp" Foreground="y" Detail="w"></power>
+    <power Name="心羅盤" Cost="0" Attribute="Intelligence" Minimum="15" Class="Survival_Trailblazer" Snippet="心羅盤" Description="迷路時恢復方向感的機率加倍。
+迷路機率降低約 15%。
+世界地圖移動速度加倍。" Tile="Abilities/sw_skill_minds_compass.png" Foreground="y" Detail="w"></power>
+    <power Name="荒野見聞：花野" Cost="25" Attribute="Intelligence" Minimum="15" Class="Survival_PlainsSurvival" Snippet="行走花野" Description="於世界地圖穿越花野時，遇到有趣事件的機率加倍。
+於花野迷路機率由 12% 降至 1%。
+於世界地圖穿越花野的速度加倍。" Tile="Abilities/sw_skill_wayfaring_flowers.png" Foreground="y" Detail="w"></power>
+    <power Name="荒野見聞：沼澤" Cost="50" Attribute="Intelligence" Minimum="15" Class="Survival_SaltmarshSurvival" Snippet="行走沼澤" Description="於世界地圖穿越鹽沼與水藤田時，遇到有趣事件的機率加倍。
+於鹽沼與水藤田迷路機率由 12% 降至 1%。
+於世界地圖穿越鹽沼與水藤田的速度加倍。" Tile="Abilities/sw_skill_wayfaring_marshes.png" Foreground="y" Detail="w"></power>
+    <power Name="荒野見聞：丘陵與高山" Cost="50" Attribute="Intelligence" Minimum="17" Class="Survival_MountainsSurvival" Snippet="行走山巒" Description="於世界地圖穿越丘陵與高山時，遇到有趣事件的機率加倍。
+於丘陵與高山迷路機率由 12% 降至 1%。
+於世界地圖穿越丘陵與高山的速度加倍。" Tile="Abilities/sw_skill_hills.png" Foreground="y" Detail="w"></power>
+    <power Name="荒野見聞：峽谷" Cost="50" Attribute="Intelligence" Minimum="17" Class="Survival_DesertCanyonSurvival" Snippet="行走沙漠峽谷" Description="於世界地圖穿越沙漠峽谷時，遇到有趣事件的機率加倍。
+於沙漠峽谷迷路機率由 12% 降至 1%。
+於世界地圖穿越沙漠峽谷的速度加倍。" Tile="Abilities/sw_skill_wayfaring_canyons.png" Foreground="y" Detail="w"></power>
+    <power Name="荒野見聞：鹽沙丘" Cost="50" Attribute="Intelligence" Minimum="19" Class="Survival_SaltDesertSurvival" Snippet="行走鹽漠" Description="於世界地圖穿越鹽沙丘時，遇到有趣事件的機率加倍。
+於鹽沙丘迷路機率由 10% 降至 1%。
+於世界地圖穿越鹽沙丘的速度加倍。" Tile="Abilities/sw_skill_wayfaring_dunes.png" Foreground="y" Detail="w"></power>
+    <power Name="荒野見聞：叢林" Cost="50" Attribute="Intelligence" Minimum="19" Class="Survival_JungleSurvival" Snippet="行走叢林" Description="於世界地圖穿越叢林時，遇到有趣事件的機率加倍。
+於叢林迷路機率由 12% 降至 1%。
+於世界地圖穿越叢林的速度加倍。" Tile="Abilities/sw_skill_wayfaring_flowers.png" Foreground="y" Detail="w"></power>
+    <power Name="荒野見聞：江河與湖泊" Cost="50" Attribute="Intelligence" Minimum="19" Class="Survival_RiversLakesSurvival" Snippet="行走江河湖泊" Description="於世界地圖橫越江河與湖泊時，遇到有趣事件的機率加倍。
+於江河與湖泊迷路機率由 12% 降至 1%。
+於世界地圖橫越江河與湖泊的速度加倍。" Tile="Abilities/sw_skill_wayfaring_rivers.png" Foreground="y" Detail="w"></power>
+    <power Name="荒野見聞：廢墟" Cost="50" Attribute="Intelligence" Minimum="21" Class="Survival_RuinsSurvival" Snippet="行走廢墟" Description="於世界地圖穿越鉻廢墟時，遇到有趣事件的機率加倍。
+於廢墟迷路機率由 12% 降至 1%。
+於世界地圖穿越廢墟的速度加倍。" Tile="Abilities/sw_skill_wayfaring_ruins.png" Foreground="y" Detail="w"></power>
+  </skill>
+
+  <skill Name="非線性" Class="Nonlinearity" Hidden="true" Description="你延展。" Cost="0" Attribute="Ego" Snippet="非線性" Tile="Mutations/precognition.bmp" Foreground="K" Detail="m">
+    <power Name="預嘗明日" Cost="200" Attribute="Ego" Minimum="30" Class="Nonlinearity_Tomorrowful" Snippet="今日體驗明日" Description="你的預知異象持續時間加倍。" Tile="Mutations/precognition.bmp" Foreground="K" Detail="m"/>
+  </skill>
+
+</skills>

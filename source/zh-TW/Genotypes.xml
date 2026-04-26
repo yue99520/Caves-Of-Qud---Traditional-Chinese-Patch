@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<genotypes>
+
+  <genotype Name="Mutated Human" MutationPoints="12" StatPoints="44" AllowedMutationCategories="*" RandomWeight="90" DisplayName="突變人" Subtypes="Callings" Class="" Tile="UI/sw_mutant.bmp" DetailColor="g" BodyObject="Humanoid" BaseHPGain="1-4" BaseSPGain="50" BaseMPGain="1" Species="human" IsMutant="true" CharacterBuilderModules="XRL.CharacterBuilds.Qud.QudCasteModule,XRL.CharacterBuilds.Qud.QudCyberneticsModule">
+    <stat Name="Strength" Minimum="10" Maximum="24" ChargenDescription="你的{{W|力量}}分數決定近戰穿透敵人護甲的成效、近戰傷害、抗強制位移的能力，以及負重上限。"/>
+    <stat Name="Agility" Minimum="10" Maximum="24" ChargenDescription="你的{{W|敏捷}}分數決定近戰與遠程武器的命中率，以及閃避攻擊的能力。"/>
+    <stat Name="Toughness" Minimum="10" Maximum="24" ChargenDescription="你的{{W|強韌}}分數決定生命值上限、自然回復速率，以及抗毒、抗病的能力。"/>
+    <stat Name="Intelligence" Minimum="10" Maximum="24" ChargenDescription="你的{{W|智力}}分數決定技能點數量與檢視遺物的能力。"/>
+    <stat Name="Willpower" Minimum="10" Maximum="24" ChargenDescription="你的{{W|意志}}分數調整主動能力的冷卻時間、抗心智攻擊的能力，並影響自然回復速率。"/>
+    <stat Name="Ego" Minimum="10" Maximum="24" ChargenDescription="你的{{W|自我}}分數決定心智突變的強度、與商人議價的能力，以及支配其他生靈意志的能力。"/>
+    <skills>
+      <skill Name="Tactics_Run" />
+      <skill Name="Survival_Camp" />
+    </skills>
+    <extrainfo>突變</extrainfo>
+    <extrainfo>中等起始屬性</extrainfo>
+    <extrainfo>對{{C|純粹聖殿}}聲望 -600</extrainfo>
+  </genotype>
+
+  <genotype Name="True Kin" MutationPoints="0" StatPoints="38" AllowedMutationCategories="" CyberneticsLicensePoints="2" RandomWeight="10" DisplayName="正統人類" Subtypes="Castes" Class="" Tile="UI/sw_truekin.bmp" DetailColor="C" BodyObject="Humanoid" BaseHPGain="1-4" BaseSPGain="70" BaseMPGain="0" Species="human" IsTrueKin="true" CharacterBuilderModules="XRL.CharacterBuilds.Qud.QudCallingModule,XRL.CharacterBuilds.Qud.QudMutationsModule">
+    <stat Name="Strength" Minimum="12" Maximum="24" ChargenDescription="Your {{W|Strength}} score determines how effectively you penetrate your opponents' armor with melee attacks, how much damage your melee attacks do, your ability to resist forced movement, and your carry capacity."/>
+    <stat Name="Agility" Minimum="12" Maximum="24" ChargenDescription="Your {{W|Agility}} score determines your accuracy with both melee and ranged weapons and your ability to dodge attacks."/>
+    <stat Name="Toughness" Minimum="12" Maximum="24" ChargenDescription="Your {{W|Toughness}} score determines your number of hit points, your natural healing rate, and your ability to resist poison and disease."/>
+    <stat Name="Intelligence" Minimum="12" Maximum="24" ChargenDescription="Your {{W|Intelligence}} score determines your number of skill points and your ability to examine artifacts."/>
+    <stat Name="Willpower" Minimum="12" Maximum="24" ChargenDescription="Your {{W|Willpower}} score modifies the cooldowns of your activated abilities, determines your ability to resist mental attacks, and modifies your natural healing rate."/>
+    <stat Name="Ego" Minimum="12" Maximum="24" ChargenDescription="你的{{W|自我}}分數決定議價能力，以及支配其他生靈意志的能力。"/>
+    <skills>
+      <skill Name="Persuasion_RebukeRobot" />
+      <skill Name="Tactics_Run" />
+      <skill Name="Survival_Camp" />
+    </skills>
+    <reputations>
+      <reputation With="Templar" Value="600" />
+    </reputations>
+    <extrainfo>高起始屬性</extrainfo>
+    <extrainfo>可使用機械強化</extrainfo>
+    <extrainfo>每升一級額外獲得 {{C|20}} 點技能點</extrainfo>
+    <extrainfo>依出身居住區獲得額外抗性</extrainfo>
+    <extrainfo>可斥退機器人</extrainfo>
+  </genotype>
+
+</genotypes>

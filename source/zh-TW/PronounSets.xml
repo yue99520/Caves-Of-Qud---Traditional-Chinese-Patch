@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<pronounsets EnableSelection="false" EnableGeneration="false" EnableConversationalExchange="false" GenerateGeneric="0" ReplicateGenders="true">
+
+  <pronounset
+    Name="player"
+    Subjective="你"
+    Objective="你"
+    PossessiveAdjective="你的"
+    SubstantivePossessive="你的"
+    Reflexive="你自己"
+    Abstract="true"
+  />
+
+  <pronounset
+    Name="plural/player"
+    Subjective="你"
+    Objective="你"
+    PossessiveAdjective="你的"
+    SubstantivePossessive="你的"
+    Reflexive="你們自己"
+    Plural="true"
+    Abstract="true"
+  />
+
+  <pronounset
+    Subjective="他"
+    Objective="他"
+    PossessiveAdjective="他的"
+    SubstantivePossessive="他的"
+    Reflexive="他自己"
+  />
+
+  <pronounset
+    Subjective="他"
+    Objective="他"
+    PossessiveAdjective="他的"
+    SubstantivePossessive="他的"
+    Reflexive="他自己"
+  />
+
+  <pronounset
+    Subjective="他"
+    Objective="他"
+    PossessiveAdjective="他的"
+    SubstantivePossessive="他的"
+    Reflexive="他自己"
+  />
+
+</pronounsets>

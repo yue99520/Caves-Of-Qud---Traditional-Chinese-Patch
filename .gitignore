@@ -1,0 +1,30 @@
+# Python 編譯暫存
+__pycache__/
+*.pyc
+*.pyo
+
+# 測試沙箱（留下 log 殘渣）
+test-sandbox/
+
+# 本機安裝狀態（每台機不同）
+backup/install_state.txt
+
+# 從遊戲目錄拷貝的英文原文（避免侵權；譯者用 extract-strings.bat 自行產生）
+source/en/
+
+# 備份的原版英文遊戲檔（同上，避免侵權；可由 install.bat 流程產生）
+backup/CoQ_Data/
+
+# 字體下載快取（16MB OTF 檔；由 download-noto-tc.bat 自動拉）
+fonts/mod/CoQZhTwFont/NotoSansTC-Regular.otf
+fonts/built/
+
+# 編輯器
+.vscode/
+.idea/
+*.swp
+*.bak
+
+# 系統
+Thumbs.db
+.DS_Store

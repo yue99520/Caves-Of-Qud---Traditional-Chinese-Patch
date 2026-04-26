@@ -1,0 +1,184 @@
+英文	繁中	分類	備註
+Caves of Qud	庫德洞窟	title	遊戲名，沿用社群通譯
+Qud	庫德	location	世界名
+Argyve	阿吉夫	character	NPC 名（音譯）
+Joppa	喬帕	location	遊戲起點村莊
+Mehmet	邁哈邁特	character	NPC 名
+Sultan	蘇丹	character	歷史人物，沿用通用譯名
+Eaters	食客	faction	「Putus Templar」分支
+Putus Templar	純粹聖殿	faction	人類至上主義派
+Hindren	鹿親	faction	鹿型人形，半文言譯法
+hindren	鹿親人	species	單個個體
+hartind	鹿戎	species	鹿親複數/類別代稱
+faun	幼鹿	species	鹿親未成年
+Mehet	邁赫特	character	若出現再定
+water ritual	水盟	custom	核心社交儀式
+sphynx-salt	人面鹽	item	音意混譯
+splayed wave	散裂波	mutation	能力名
+Acrobatics	體術	skill	靈活技能
+Axe	斧	skill	武器類
+Bow and Rifle	弓與槍	skill	武器類
+Cudgel	短棍	skill	武器類
+Long Blade	長刃	skill	武器類
+Short Blade	短刃	skill	武器類
+Heavy Weapon	重兵器	skill	武器類
+Pistol	手槍	skill	武器類
+Customs and Folklore	習俗與傳說	skill	社交知識
+Cooking and Gathering	烹飪與採集	skill	生存
+Persuasion	說服	skill	社交
+Tactics	戰術	skill	戰鬥輔助
+Tinkering	修補	skill	製造
+Single Weapon Fighting	單兵刃戰	skill	武器流派
+Multiweapon Fighting	多兵刃戰	skill	武器流派
+Two-handed Weapon Fighting	雙手兵刃戰	skill	武器流派
+Dual Wield	雙持	skill	武器流派
+Endurance	耐力	skill	生存
+Survival	求生	skill	生存
+Acrobatics	體術	skill	重複保留為錨
+Cleave	劈裂	power	斧技能
+Dismember	斷肢	power	斧技能
+Hook and Drag	鉤拉	power	斧技能
+Decapitate	斬首	power	斧技能
+Berserk	狂暴	power	斧技能
+Charging Strike	衝鋒突擊	power	斧/短棍技能
+Bludgeon	重擊	power	短棍
+Conk	昏擊	power	短棍
+Backswing	迴擺	power	短棍
+Slam	猛摜	power	短棍
+Demolish	摧毀	power	短棍
+Steady Hands	穩手	power	遠程
+Draw a Bead	瞄準	power	遠程
+Suppressive Fire	壓制射擊	power	遠程
+Wounding Fire	傷敵射擊	power	遠程
+Sure Fire	必中射擊	power	遠程
+Beacon Fire	標記射擊	power	遠程
+Ultra Fire	極限射擊	power	遠程
+Tactful	得體	power	習俗
+Trash Divining	拾遺	power	習俗
+Meal Preparation	調膳	power	烹飪
+Harvestry	採摘	power	烹飪
+Butchery	屠宰	power	烹飪
+Spicer	調味	power	烹飪
+Carbide Chef	碳化師	power	烹飪
+Swift Reflexes	迅捷反射	power	體術
+Spry	矯健	power	體術
+Jump	跳躍	power	體術
+Tumble	翻滾	power	體術
+Esper	靈能者	mutation	心智變種
+Chimera	嵌合者	mutation	物理變種
+Unstable Genome	不穩基因	mutation	可選定
+Adrenal Control	腎上腺控制	mutation	物理
+Beak	喙	mutation	物理
+Burrowing Claws	鑽掘爪	mutation	物理
+Carapace	甲殼	mutation	物理
+Corrosive Gas Generation	腐蝕氣排放	mutation	物理
+Double-muscled	雙肌質	mutation	物理
+Electrical Generation	電力生成	mutation	物理
+Electromagnetic Pulse	電磁脈衝	mutation	物理
+Flaming Ray	焰射	mutation	物理
+Freezing Ray	冰射	mutation	物理
+Heightened Hearing	聽力增強	mutation	物理
+Heightened Quickness	迅速增強	mutation	物理
+Horns	角	mutation	物理
+Metamorphosis	變形	mutation	物理
+Multiple Arms	多臂	mutation	物理
+Multiple Legs	多足	mutation	物理
+Night Vision	夜視	mutation	物理
+Phasing	相變	mutation	物理
+Photosynthetic Skin	光合膚	mutation	物理
+Quills	刺羽	mutation	物理
+Regeneration	再生	mutation	物理
+Sleep Gas Generation	眠氣排放	mutation	物理
+Slime Glands	黏液腺	mutation	物理
+Spinnerets	絲腺	mutation	物理
+Stinger	螫針	mutation	物理
+Thick Fur	厚毛	mutation	物理
+Triple-jointed	三關節	mutation	物理
+Two-headed	雙頭	mutation	物理
+Two-hearted	雙心	mutation	物理
+Wings	翅膀	mutation	物理
+Albino	白化	mutation	物理缺陷
+Amphibious	兩棲	mutation	物理缺陷
+Brittle Bones	脆骨	mutation	物理缺陷
+Nerve Poppy	神經罌粟	mutation	物理缺陷（不感痛）
+Carnivorous	肉食	mutation	物理缺陷
+Cold-Blooded	冷血	mutation	物理缺陷
+Electromagnetic Impulse	電磁衝動	mutation	物理缺陷
+Hooks for Feet	鉤足	mutation	物理缺陷
+Irritable Genome	躁怒基因	mutation	物理缺陷
+Myopic	近視	mutation	物理缺陷
+Spontaneous Combustion	自燃	mutation	物理缺陷
+Tonic Allergy	藥劑過敏	mutation	物理缺陷
+Beguiling	蠱惑	mutation	心智
+Burgeoning	繁茂	mutation	心智
+Clairvoyance	靈視	mutation	心智
+Confusion	迷亂	mutation	心智
+Cryokinesis	寒動	mutation	心智
+Disintegration	分解	mutation	心智
+Domination	支配	mutation	心智
+Ego Projection	自我投射	mutation	心智
+Force Bubble	力場泡	mutation	心智
+Force Wall	力場牆	mutation	心智
+Kindle	引燃	mutation	心智
+Light Manipulation	光操控	mutation	心智
+Mass Mind	眾心	mutation	心智
+Mental Mirror	心鏡	mutation	心智
+neuter	無性	gender	代名詞用「它」
+nonspecific	不指明	gender	代名詞用「他」（中性）
+male	男	gender	代名詞用「他」
+female	女	gender	代名詞用「她」
+plural	複數	gender	代名詞用「他們」
+collective	集合	gender	代名詞用「他們」
+hindren male	鹿親男	gender	專屬性別
+hindren female	鹿親女	gender	專屬性別
+DV	閃避值	stat	Dodge Value
+AV	護甲值	stat	Armor Value
+HP	生命	stat	Hit Points
+MP	法力	stat	Magic Points
+Str	力量	attribute	Strength
+Agi	敏捷	attribute	Agility
+Tou	強韌	attribute	Toughness
+Int	智力	attribute	Intelligence
+Will	意志	attribute
+Ego	自我	attribute
+modifier	修正	mechanic
+penetration	穿透	mechanic	遊戲核心傷害結構
+critical hit	致命一擊	mechanic
+cooldown	冷卻	mechanic
+penetrate	穿透	verb
+melee	近戰	mechanic
+missile	遠程	mechanic
+Activated	主動	ability	能力分類
+Toggleable	開關	ability	能力分類
+Passive	被動	ability	能力分類
+flinch	退縮	verb
+daze	眩暈	status
+stun	昏迷	status	更重的眩暈
+prone	仆倒	status
+disarm	繳械	verb
+bleed	流血	status
+charge	衝鋒	verb
+mark	標記	verb	遠程鎖定
+inspired	靈感	status	烹飪相關
+fresh ingredient	新鮮食材	item
+campfire	營火	object
+recipe	食譜	item
+status effect	狀態效果	mechanic
+Save	豁免	mechanic	saving throw
+saving throw	豁免	mechanic	D&D 風格
+toughness save	強韌豁免	mechanic
+strength save	力量豁免	mechanic
+agility save	敏捷豁免	mechanic
+Difficulty	難度	mechanic	豁免難度
+faction allies	派系盟友	mechanic
+reputation	聲望	mechanic
+gossip	閒話	mechanic
+secret	秘密	mechanic	可學的隱藏資訊
+Mods	模組	system
+Tinker	修補匠	system	製造系統
+artifact	遺物	item	古代物品
+scrap	廢料	item	拆解材料
+Tactics	戰術	skill	（重複錨點）
+Juke	假動作	power	戰術
+Hurdle	跨越	power	戰術
+Sprint	衝刺	power	戰術
